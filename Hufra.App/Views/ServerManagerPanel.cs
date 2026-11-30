@@ -28,7 +28,7 @@ namespace Hufra.App.Views
         private readonly TextBox _annTitle = new TextBox { Margin = new Thickness(0, 0, 0, 8), Padding = new Thickness(6, 4, 6, 4) };
         private readonly TextBox _annText = new TextBox { Margin = new Thickness(0, 0, 0, 8), Padding = new Thickness(6, 4, 6, 4), AcceptsReturn = true, TextWrapping = TextWrapping.Wrap, MinHeight = 90 };
         private readonly TextBox _annImage = new TextBox { Margin = new Thickness(0, 0, 0, 8), Padding = new Thickness(6, 4, 6, 4) };
-        private readonly TextBox _annColor = new TextBox { Text = "#C1121F", Margin = new Thickness(0, 0, 0, 8), Padding = new Thickness(6, 4, 6, 4) };
+        private readonly TextBox _annColor = new TextBox { Text = "#8A4E28", Margin = new Thickness(0, 0, 0, 8), Padding = new Thickness(6, 4, 6, 4) };
         private readonly CheckBox _annEveryone = new CheckBox { Content = "منشن @everyone", Margin = new Thickness(0, 0, 0, 8) };
 
         public ServerManagerPanel(DiscordApi api, string guildId, string guildName)
@@ -169,7 +169,7 @@ namespace Hufra.App.Views
         {
             string name = Ui.Ask(Window.GetWindow(this), "رتبة جديدة", "اسم الرتبة:");
             if (string.IsNullOrWhiteSpace(name)) return;
-            string color = Ui.Ask(Window.GetWindow(this), "لون الرتبة", "اللون بصيغة hex (مثال #C1121F)، أو اتركه فارغاً:", "#C1121F");
+            string color = Ui.Ask(Window.GetWindow(this), "لون الرتبة", "اللون بصيغة hex (مثال #8A4E28)، أو اتركه فارغاً:", "#8A4E28");
             await Run("جاري الإنشاء...", () => _api.CreateRoleAsync(_gid, name.Trim(), Ui.ParseColor(color), 0UL, false, false), "تم إنشاء الرتبة «" + name.Trim() + "»");
             await ReloadAsync();
         }
@@ -185,7 +185,7 @@ namespace Hufra.App.Views
             }
             else
             {
-                string color = Ui.Ask(Window.GetWindow(this), "لون الرتبة", "اللون بصيغة hex (مثال #C1121F):", "#C1121F");
+                string color = Ui.Ask(Window.GetWindow(this), "لون الرتبة", "اللون بصيغة hex (مثال #8A4E28):", "#8A4E28");
                 if (string.IsNullOrWhiteSpace(color)) return;
                 await Run("جاري التعديل...", () => _api.UpdateRoleAsync(_gid, r.Id, null, Ui.ParseColor(color), null), "تم تغيير اللون");
             }

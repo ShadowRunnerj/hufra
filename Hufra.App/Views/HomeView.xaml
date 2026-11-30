@@ -6,17 +6,17 @@
         <Border Height="170" CornerRadius="18" ClipToBounds="True">
             <Border.Background>
                 <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
-                    <GradientStop Color="#F6E1E3" Offset="0" />
-                    <GradientStop Color="#F0A3A8" Offset="0.45" />
-                    <GradientStop Color="#8E1520" Offset="1" />
+                    <GradientStop Color="#F3E3CB" Offset="0" />
+                    <GradientStop Color="#D9A877" Offset="0.45" />
+                    <GradientStop Color="#7A4423" Offset="1" />
                 </LinearGradientBrush>
             </Border.Background>
             <Grid Margin="34,0">
-                <TextBlock Text="ح" FontSize="210" FontWeight="Bold" Foreground="#1E1E22" Opacity="0.10"
+                <TextBlock Text="ح" FontSize="210" FontWeight="Bold" Foreground="#5B2F17" Opacity="0.10"
                            HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,-30,0,0" />
                 <StackPanel VerticalAlignment="Center" HorizontalAlignment="Right">
-                    <TextBlock Text="حُفرة" FontSize="52" FontWeight="Bold" Foreground="#0D0D0F" />
-                    <TextBlock Text="مساعد سيرفر الديسكورد — اكتب اللي تبيه وأنا أسوّيه" FontSize="14" Foreground="#1E1E22" />
+                    <TextBlock Text="حُفرة" FontSize="52" FontWeight="Bold" Foreground="#2E1B10" />
+                    <TextBlock Text="مساعد سيرفر الديسكورد — اكتب اللي تبيه وأنا أسوّيه" FontSize="14" Foreground="#583019" />
                 </StackPanel>
             </Grid>
         </Border>

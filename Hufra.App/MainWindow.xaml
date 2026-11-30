@@ -24,7 +24,7 @@
                 <StackPanel DockPanel.Dock="Top" Orientation="Vertical" Margin="0,26,0,18"
                             HorizontalAlignment="Center">
                     <Border Width="84" Height="84" CornerRadius="20" ClipToBounds="True"
-                            BorderBrush="#7A1B24" BorderThickness="1.5">
+                            BorderBrush="#7A4A2A" BorderThickness="1.5">
                         <Image Source="Assets/hufra_logo.png" Stretch="UniformToFill" />
                     </Border>
                     <TextBlock Text="حُفرة" FontSize="24" FontWeight="Bold"
@@ -59,28 +59,6 @@
                             </Grid.ColumnDefinitions>
                             <TextBlock Grid.Column="0" Text="🤖" FontSize="15" VerticalAlignment="Center" />
                             <TextBlock Grid.Column="1" Text="بوت الديسكورد" VerticalAlignment="Center" />
-                        </Grid>
-                    </RadioButton>
-                    <RadioButton x:Name="NavServers" Style="{StaticResource NavButtonStyle}"
-                                 GroupName="Nav" Checked="Nav_Checked" Tag="Servers">
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="30" />
-                                <ColumnDefinition Width="*" />
-                            </Grid.ColumnDefinitions>
-                            <TextBlock Grid.Column="0" Text="🏠" FontSize="16" VerticalAlignment="Center" />
-                            <TextBlock Grid.Column="1" Text="سيرفراتي" VerticalAlignment="Center" />
-                        </Grid>
-                    </RadioButton>
-                    <RadioButton x:Name="NavCommands" Style="{StaticResource NavButtonStyle}"
-                                 GroupName="Nav" Checked="Nav_Checked" Tag="Commands">
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="30" />
-                                <ColumnDefinition Width="*" />
-                            </Grid.ColumnDefinitions>
-                            <TextBlock Grid.Column="0" Text="⚙" FontSize="16" VerticalAlignment="Center" />
-                            <TextBlock Grid.Column="1" Text="أوامر البوت" VerticalAlignment="Center" />
                         </Grid>
                     </RadioButton>
                     <RadioButton x:Name="NavUpdates" Style="{StaticResource NavButtonStyle}"
@@ -120,7 +98,7 @@
 
                 <!-- بطاقة الدعم أسفل الشريط -->
                 <Border DockPanel.Dock="Bottom" Margin="14,0,14,16" Padding="12" CornerRadius="14"
-                        Background="#25161A" BorderBrush="#7A1B24" BorderThickness="1">
+                        Background="#4A2B18" BorderBrush="#7A4A2A" BorderThickness="1">
                     <StackPanel>
                         <TextBlock Text="💬  الدعم الفني" FontWeight="Bold" FontSize="13"
                                    Foreground="{StaticResource AccentGoldBrush}" HorizontalAlignment="Center" />
@@ -143,7 +121,7 @@
 
             <!-- شريط علوي: أيقونة الحساب (أعلى يمين) + عنوان الصفحة الحالية -->
             <Border Grid.Row="0" Background="{StaticResource CardBackgroundBrush}"
-                    BorderBrush="#E2D8D8" BorderThickness="0,0,0,1" Padding="20,10">
+                    BorderBrush="#E5DDD0" BorderThickness="0,0,0,1" Padding="20,10">
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="Auto" />
@@ -163,7 +141,7 @@
                     </Border>
 
                     <Border Grid.Column="1" x:Name="UpdateBanner" Visibility="Collapsed" Margin="12,0,0,0"
-                            Background="#FFECEC" BorderBrush="{StaticResource AccentGoldBrush}" BorderThickness="1"
+                            Background="#FFF4DC" BorderBrush="{StaticResource AccentGoldBrush}" BorderThickness="1"
                             CornerRadius="16" Padding="12,3" VerticalAlignment="Center">
                         <StackPanel Orientation="Horizontal">
                             <TextBlock x:Name="UpdateText" Text="🔔 تحديث جديد متوفر!" FontWeight="Bold" FontSize="12"
@@ -186,7 +164,7 @@
             <Popup x:Name="ProfilePopup" PlacementTarget="{Binding ElementName=AvatarButton}"
                    Placement="Bottom" StaysOpen="False" HorizontalOffset="0" VerticalOffset="6">
                 <Border Background="White" CornerRadius="12" Padding="18" Width="300"
-                        BorderBrush="#E2D8D8" BorderThickness="1">
+                        BorderBrush="#E5DDD0" BorderThickness="1">
                     <StackPanel FlowDirection="RightToLeft">
                         <StackPanel Orientation="Horizontal">
                             <Border Width="52" Height="52" CornerRadius="26" Cursor="Hand"
@@ -210,7 +188,7 @@
                         <Button Content="حفظ" Style="{StaticResource PrimaryButtonStyle}" Padding="10,6"
                                 Margin="0,12,0,0" HorizontalAlignment="Right" Click="SaveProfile_Click" />
 
-                        <Border Height="1" Background="#E2D8D8" Margin="0,14,0,10" />
+                        <Border Height="1" Background="#E5DDD0" Margin="0,14,0,10" />
 
                         <TextBlock Text="الألعاب اللي عرّبتها" FontWeight="Bold" FontSize="13"
                                    Foreground="{StaticResource BrownDarkestBrush}" />
@@ -225,7 +203,7 @@
       </Grid>
 
       <!-- شريط الحالة -->
-      <Border Grid.Row="1" Background="#0D0D0F">
+      <Border Grid.Row="1" Background="#2E1B10">
         <Grid Margin="16,0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />

@@ -3,16 +3,16 @@
 
     <!-- الهوية: صدأ/نحاس دافئ (مستوحى من شعار معدني صدئ) مع لمسة ذهبية للتمييز -->
 
-    <Color x:Key="BrownDarkestColor">#0D0D0F</Color>
-    <Color x:Key="BrownDarkColor">#1E1E22</Color>
-    <Color x:Key="BrownPrimaryColor">#C1121F</Color>
-    <Color x:Key="BrownLightColor">#F0A3A8</Color>
-    <Color x:Key="AccentGoldColor">#FF4D4D</Color>
-    <Color x:Key="CreamBackgroundColor">#F3F0F0</Color>
+    <Color x:Key="BrownDarkestColor">#2E1B10</Color>
+    <Color x:Key="BrownDarkColor">#583019</Color>
+    <Color x:Key="BrownPrimaryColor">#8A4E28</Color>
+    <Color x:Key="BrownLightColor">#D8A876</Color>
+    <Color x:Key="AccentGoldColor">#D19A3E</Color>
+    <Color x:Key="CreamBackgroundColor">#F7F0E6</Color>
     <Color x:Key="CardBackgroundColor">#FFFFFF</Color>
     <Color x:Key="SuccessColor">#4E7A51</Color>
     <Color x:Key="WarningColor">#B5651D</Color>
-    <Color x:Key="DangerColor">#B00020</Color>
+    <Color x:Key="DangerColor">#A6402F</Color>
 
     <SolidColorBrush x:Key="BrownDarkestBrush" Color="{StaticResource BrownDarkestColor}" />
     <SolidColorBrush x:Key="BrownDarkBrush" Color="{StaticResource BrownDarkColor}" />
@@ -27,8 +27,8 @@
 
     <!-- تدرج الشريط الجانبي: من صدئ غامق فوق لأغمق شوي تحت -->
     <LinearGradientBrush x:Key="SidebarGradientBrush" StartPoint="0,0" EndPoint="0,1">
-        <GradientStop Color="#17171A" Offset="0" />
-        <GradientStop Color="#0D0D0F" Offset="1" />
+        <GradientStop Color="#3D2213" Offset="0" />
+        <GradientStop Color="#2E1B10" Offset="1" />
     </LinearGradientBrush>
 
     <!-- نمط زر التنقل الجانبي: خلفية عند التفعيل + خط ذهبي جانبي يوضح العنصر النشط -->
