@@ -188,7 +188,7 @@ namespace Hufra.App.Views
             if (store) Transcript.Add((user, text));
             var bubble = new Border
             {
-                Background = user ? (Brush)FindResource("BrownPrimaryBrush") : new SolidColorBrush(Color.FromRgb(0xF7, 0xF0, 0xE6)),
+                Background = user ? (Brush)FindResource("BrownPrimaryBrush") : new SolidColorBrush(Color.FromRgb(0xF3, 0xF0, 0xF0)),
                 CornerRadius = new CornerRadius(12),
                 Padding = new Thickness(12, 8, 12, 8),
                 Margin = new Thickness(user ? 60 : 0, 4, user ? 0 : 60, 4),

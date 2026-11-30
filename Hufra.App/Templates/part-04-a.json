@@ -1,0 +1,1782 @@
+[
+ {
+  "id": 61,
+  "name": "سيرفر فايف إم شرطة وعسكرية",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🚔",
+  "colors": [
+   "#1e3a8a",
+   "#050816"
+  ],
+  "description": "مقر قطاعات الشرطة والجيش في مدينة رول بلاي: مراكز، رتب عسكرية، بلاغات، ومداولات القيادة.",
+  "roles": [
+   {
+    "name": "🎖️ قائد القطاعات",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "⭐ لواء الأمن",
+    "color": "#e74c3c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🛰️ ضابط عمليات",
+    "color": "#e67e22",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "ManageNicknames",
+     "MoveMembers",
+     "MuteMembers"
+    ]
+   },
+   {
+    "name": "🚓 ملازم دوريات",
+    "color": "#3498db",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🔫 جندي نظامي",
+    "color": "#1abc9c",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "📻 متدرب أكاديمية",
+    "color": "#9b59b6",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker",
+     "Stream",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🧍 مواطن",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 بوابة القطاعات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🪪・تعريف-القطاعات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تعرّف على القطاعات المتاحة للتقديم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・لوائح-الخدمة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "لوائح الخدمة والانضباط العسكري",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📣・نشرة-القيادة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "قرارات القيادة العليا",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "🗞️・ترقيات-الأسبوع",
+      "type": "text",
+      "readOnly": true,
+      "topic": "الترقيات والأوسمة المعلنة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🚓 قطاع الشرطة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📡・نداء-الدوريات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تنسيق الدوريات الميدانية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧾・محاضر-الضبط",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تسجيل المحاضر الرسمية بعد كل حالة",
+      "visibleTo": null,
+      "slowmode": 5,
+      "purpose": null
+     },
+     {
+      "name": "🚨・كود-ثلاثة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أوامر الطوارئ والتحرك السريع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗂️・سجل-المطلوبين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قائمة المطلوبين داخل المدينة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🪖 القطاع العسكري",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🗺️・خطط-الانتشار",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خرائط الانتشار والمهام",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎯・تقارير-المهمات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ما تم إنجازه في كل مهمة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🛡️・نقاط-التفتيش",
+      "type": "text",
+      "readOnly": false,
+      "topic": "توزيع الحواجز والتفتيش",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🪂・الوحدات-الخاصة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "للتقديم على الوحدات الخاصة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎙️ الأجهزة اللاسلكية",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 اللاسلكي الرئيسي",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 ترددات الشرطة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 ترددات الجيش",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة العمليات",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 قاعة الإحاطة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "📝 التقديم والشؤون",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📥・تقديم-الانضمام",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تقديم على الشرطة أو الجيش",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎫・شكاوى-العسكريين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "بلاغات على ضباط ومنتسبين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     },
+     {
+      "name": "💡・مقترحات-التطوير",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أفكار لتطوير القطاعات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🏖️・طلبات-الإجازة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "إبلاغ الغياب المسبق",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 القيادة",
+    "visibleTo": [
+     "🎖️ قائد القطاعات",
+     "⭐ لواء الأمن",
+     "🛰️ ضابط عمليات"
+    ],
+    "channels": [
+     {
+      "name": "🧠・مجلس-القيادة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش القيادة السري",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📋・سجل-التدقيق",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سجلات الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔊 اجتماع الضباط",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) الالتزام بالزي والرتبة والتسلسل القيادي أثناء الخدمة.",
+   "2) لا تُنفَّذ إجراءات القبض إلا وفق لوائح الخدمة المكتوبة.",
+   "3) يمنع إساءة استخدام الصلاحيات العسكرية ضد المدنيين بلا مبرر.",
+   "4) الاتصال اللاسلكي للعمليات فقط، والمزاح في غرفة مستقلة.",
+   "5) أي تجاوز يُرفع عبر قناة الشكاوى وليس في الشات العام.",
+   "6) الغياب أكثر من أسبوع بدون إجازة مسجلة يعرّضك لسحب الرتبة."
+  ],
+  "welcome": "أهلاً بك في قطاعات الشرطة والجيش. اطّلع على تعريف القطاعات ولوائح الخدمة ثم قدّم طلب الانضمام وانتظر مقابلة الضابط المسؤول.",
+  "goodbye": "تم تسريحك من الخدمة. نشكر ما قدّمته من انضباط، وبابنا مفتوح لعودتك بطلب جديد.",
+  "systems": [
+   "نظام تقديمات",
+   "نظام بلاغات",
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الأعضاء",
+   "منع الروابط لغير الضباط",
+   "حد إرسال الصور للمتدربين"
+  ],
+  "instructions": "بعد التطبيق اربط قناة التقديم ببوت التقديمات، ووزّع رتب القطاعات يدوياً على الضباط المعتمدين، وفعّل سجل التدقيق للقيادة فقط."
+ },
+ {
+  "id": 62,
+  "name": "سيرفر فايف إم دعم فني",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🛠️",
+  "colors": [
+   "#0f766e",
+   "#04100f"
+  ],
+  "description": "مركز مساعدة لمشاكل فايف إم: الكراش، الأخطاء الشائعة، تثبيت المودات، وحلول الأداء خطوة بخطوة.",
+  "roles": [
+   {
+    "name": "🧰 مدير الدعم",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🔧 مهندس حلول",
+    "color": "#e74c3c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🩺 فني مساعد",
+    "color": "#e67e22",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "ManageNicknames",
+     "MoveMembers",
+     "MuteMembers"
+    ]
+   },
+   {
+    "name": "📚 خبير موثّق",
+    "color": "#2ecc71",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🧪 مختبر أخطاء",
+    "color": "#3498db",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🆘 عميل مدعوم",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 المركز",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "👋・استقبال-الدعم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "كيف تطلب المساعدة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・آداب-الدعم",
+      "type": "text",
+      "readOnly": true,
+      "topic": "قواعد طلب المساعدة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📣・حالة-الخوادم",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أعطال وصيانة معلنة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "📘・دليل-البداية",
+      "type": "text",
+      "readOnly": true,
+      "topic": "خطوات تشغيل فايف إم من الصفر",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🐞 مشاكل التشغيل",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💥・كراش-اللعبة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أخطاء الإغلاق المفاجئ",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧱・خطأ-التحميل",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تعلق عند شاشة التحميل",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔌・مشاكل-الاتصال",
+      "type": "text",
+      "readOnly": false,
+      "topic": "فصل أو بينغ مرتفع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎞️・انخفاض-الفريمات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تحسين الأداء",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧊・تهنيج-الصوت",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مشاكل الميكروفون والصوت المكاني",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "📦 المودات والملفات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🧩・تثبيت-المودات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "شرح تركيب الإضافات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗃️・تنظيف-الكاش",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مسح الملفات المؤقتة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎨・حزم-الجرافيك",
+      "type": "text",
+      "readOnly": false,
+      "topic": "إعدادات ReShade وغيرها",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧬・تحديثات-الباتش",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أخبار آخر تحديث",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎫 طلبات المساعدة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎟️・افتح-تذكرة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مشكلة تحتاج فني",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     },
+     {
+      "name": "📸・ارفق-سجل-الأخطاء",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أرفق ملف logs الخاص بك",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "💡・اقتراحات-الدليل",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ما ينقص الدليل؟",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     }
+    ]
+   },
+   {
+    "name": "🎙️ مساعدة صوتية",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 مساعدة مباشرة 1",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 مساعدة مباشرة 2",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة شاشة مشتركة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 الفريق",
+    "visibleTo": [
+     "🧰 مدير الدعم",
+     "🔧 مهندس حلول",
+     "🩺 فني مساعد"
+    ],
+    "channels": [
+     {
+      "name": "🧠・نقاش-الفنيين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "حالات صعبة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📋・سجل-الدعم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سجلات الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) اكتب مشكلتك بشكل كامل مع رقم النسخة والمواصفات.",
+   "2) ممنوع نشر مفاتيح اللعبة أو ملفات مقرصنة.",
+   "3) جرّب الحلول المثبتة قبل فتح تذكرة جديدة.",
+   "4) لا تنادِ الفنيين بالمنشن، سيرد أول متاح.",
+   "5) أغلق تذكرتك بعد حل المشكلة وشارك الحل.",
+   "6) لا تُطلب أي بيانات حسابات أو كلمات مرور."
+  ],
+  "welcome": "مرحباً بك في مركز الدعم الفني. ابدأ بدليل البداية، وإن لم تُحل مشكلتك افتح تذكرة وأرفق سجل الأخطاء ليساعدك أحد الفنيين.",
+  "goodbye": "نتمنى أن تكون مشكلتك حُلّت. إن عادت إليك الأعطال فنحن هنا في أي وقت.",
+  "systems": [
+   "نظام تذاكر",
+   "نظام اقتراحات",
+   "سجلات الإدارة",
+   "نظام بلاغات"
+  ],
+  "protection": [
+   "مستوى التحقق: متوسط",
+   "منع ملفات التنفيذ exe في الرفع",
+   "فلتر الروابط المشبوهة",
+   "حد إرسال سريع في قنوات الحلول"
+  ],
+  "instructions": "فعّل بوت التذاكر على قناة افتح-تذكرة، وثبّت الأدلة في قنوات المشاكل، وأعطِ رتبة خبير موثّق لمن يحل بنجاح عدداً من التذاكر."
+ },
+ {
+  "id": 63,
+  "name": "سيرفر فايف إم متجر",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🛒",
+  "colors": [
+   "#7c2d12",
+   "#0c0604"
+  ],
+  "description": "متجر لخدمات فايف إم: سيارات، مودات، سكربتات، وباقات VIP مع نظام طلبات وضمان واضح.",
+  "roles": [
+   {
+    "name": "💼 صاحب المتجر",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🧾 مدير المبيعات",
+    "color": "#e74c3c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🛍️ بائع معتمد",
+    "color": "#e67e22",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "ManageNicknames",
+     "MoveMembers",
+     "MuteMembers"
+    ]
+   },
+   {
+    "name": "💎 عميل VIP",
+    "color": "#9b59b6",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🏷️ عميل سابق",
+    "color": "#3498db",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🛒 زائر المتجر",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 واجهة المتجر",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🏪・مرحباً-بالمتجر",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تعريف بالخدمات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・سياسة-الشراء",
+      "type": "text",
+      "readOnly": true,
+      "topic": "شروط الدفع والاسترجاع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📣・عروض-اليوم",
+      "type": "text",
+      "readOnly": true,
+      "topic": "خصومات وحزم جديدة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "🌟・آراء-العملاء",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تقييمات الزبائن",
+      "visibleTo": null,
+      "slowmode": 5,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🚗 المعروضات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🏎️・سيارات-حصرية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "موديلات مخصصة للسيرفرات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "👮・مركبات-الطوارئ",
+      "type": "text",
+      "readOnly": false,
+      "topic": "باقات الشرطة والإسعاف",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧩・سكربتات-جاهزة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أنظمة جاهزة للتركيب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗺️・خرائط-ومباني",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ماب وإنتيريور",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "💳・باقات-VIP",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ميزات الاشتراكات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🧾 الطلبات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🛎️・اطلب-الآن",
+      "type": "text",
+      "readOnly": false,
+      "topic": "افتح طلب شراء",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     },
+     {
+      "name": "🔎・حالة-الطلب",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تابع طلبك",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🛡️・الضمان-والدعم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خدمة ما بعد البيع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "💡・اقتراح-منتج",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ماذا تريد أن نضيف؟",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     }
+    ]
+   },
+   {
+    "name": "🎙️ الصوتيات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 استشارة قبل الشراء",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 تسليم مباشر",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 مجلس العملاء",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 المبيعات",
+    "visibleTo": [
+     "💼 صاحب المتجر",
+     "🧾 مدير المبيعات",
+     "🛍️ بائع معتمد"
+    ],
+    "channels": [
+     {
+      "name": "💰・سجل-المدفوعات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مراجعة الحوالات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧠・نقاش-البائعين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تنسيق الطلبات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📋・سجل-المتجر",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سجلات الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     }
+    ]
+   },
+   {
+    "name": "🖼️ المجتمع",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・سوالف-الزبائن",
+      "type": "text",
+      "readOnly": false,
+      "topic": "دردشة حرة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "🤝・تبادل-خبرات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تجارب التركيب والإعداد",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) لا يتم التسليم قبل التأكد من الدفع عبر المسؤول.",
+   "2) ممنوع الاحتيال أو التبليغ الكاذب عن الدفع.",
+   "3) يمنع إعادة بيع المنتجات أو تسريبها.",
+   "4) كل طلب عبر التذكرة فقط وليس الخاص.",
+   "5) الاسترجاع حسب سياسة الضمان المعلنة.",
+   "6) الألفاظ مع البائعين تُحاسب بالحظر."
+  ],
+  "welcome": "أهلاً بك في المتجر. تصفّح المعروضات، واقرأ سياسة الشراء ثم افتح طلباً وسيتواصل معك البائع المعتمد.",
+  "goodbye": "شكراً لزيارتك المتجر. نرحب بعودتك متى احتجت لخدماتنا.",
+  "systems": [
+   "نظام تذاكر",
+   "نظام اقتراحات",
+   "سجلات الإدارة",
+   "نظام رتب تلقائية"
+  ],
+  "protection": [
+   "مستوى التحقق: متوسط",
+   "منع الروابط الخارجية لغير البائعين",
+   "فلتر المحتوى للجميع",
+   "منع الإشارة الجماعية"
+  ],
+  "instructions": "اربط بوت التذاكر بقناة اطلب-الآن، وحدّث قناة العروض دورياً، وأعطِ رتبة عميل VIP يدوياً بعد تأكيد الدفع."
+ },
+ {
+  "id": 64,
+  "name": "سيرفر فايف إم صناع محتوى",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🎬",
+  "colors": [
+   "#9d174d",
+   "#12040b"
+  ],
+  "description": "مجتمع ستريمرز ومصوري مقاطع رول بلاي: مشاركة البثوث، نقد المقاطع، مونتاج، وتنسيق الظهور.",
+  "roles": [
+   {
+    "name": "🎥 مدير المبدعين",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🎞️ منسق البثوث",
+    "color": "#e74c3c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "📡 مشرف المحتوى",
+    "color": "#e67e22",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "ManageNicknames",
+     "MoveMembers",
+     "MuteMembers"
+    ]
+   },
+   {
+    "name": "🌟 ستريمر معتمد",
+    "color": "#9b59b6",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker",
+     "Stream",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🎬 صانع مقاطع",
+    "color": "#3498db",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "✂️ محرر مونتاج",
+    "color": "#2ecc71",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "👀 متابع",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 الاستوديو",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎤・أهلاً-بالمبدعين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تعريف بالمجتمع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・ميثاق-النشر",
+      "type": "text",
+      "readOnly": true,
+      "topic": "شروط نشر المحتوى",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📣・إعلانات-الاستوديو",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أخبار المجتمع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "🔴・بث-مباشر-الآن",
+      "type": "text",
+      "readOnly": false,
+      "topic": "إعلان البث لحظة بدئه",
+      "visibleTo": null,
+      "slowmode": 5,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎞️ المقاطع",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎬・مقاطع-رول-بلاي",
+      "type": "text",
+      "readOnly": false,
+      "topic": "شارك أفضل مقاطعك",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "😂・لقطات-مضحكة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أطرف المواقف",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚗・مطاردات-سينمائية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "لقطات الحركة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗣️・نقد-المقاطع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "آراء بنّاءة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏆・مقطع-الأسبوع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تصويت الأفضل",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "✂️ ورشة الإنتاج",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🖥️・برامج-المونتاج",
+      "type": "text",
+      "readOnly": false,
+      "topic": "Premiere وDaVinci",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎚️・إعدادات-OBS",
+      "type": "text",
+      "readOnly": false,
+      "topic": "إعدادات البث والتسجيل",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎨・ثمنيلز-وهويات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تصاميم الغلاف",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎵・موسيقى-بلا-حقوق",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مصادر الصوت الآمنة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🤝 الكولابس",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔁・تبادل-دعم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تبادل المتابعات بشروط",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧑‍🤝‍🧑・ابحث-عن-ضيف",
+      "type": "text",
+      "readOnly": false,
+      "topic": "طلب ظهور مشترك",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "💡・أفكار-محتوى",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات سلاسل",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     }
+    ]
+   },
+   {
+    "name": "🎙️ الغرف الصوتية",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 غرفة بث مشترك",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 مونتاج جماعي",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 تجربة الصوت",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 ستوديو الضيوف",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 الإدارة",
+    "visibleTo": [
+     "🎥 مدير المبدعين",
+     "🎞️ منسق البثوث",
+     "📡 مشرف المحتوى"
+    ],
+    "channels": [
+     {
+      "name": "🧠・شؤون-الإدارة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش الفريق",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📋・سجل-الاستوديو",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سجلات الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) لا تنشر مقاطع تتضمن إساءة شخصية أو تشهيراً بلاعبين.",
+   "2) الإعلان عن البث في قناته فقط.",
+   "3) النقد يكون للمقطع لا لصاحبه.",
+   "4) تبادل المتابعات لا يُشترط فيه الإلزام.",
+   "5) نسب المحتوى لأصحابه دائماً.",
+   "6) ممنوع الموسيقى المحمية بحقوق في مقاطعك المنشورة هنا."
+  ],
+  "welcome": "مرحباً بك بين صناع المحتوى. عرّف بقناتك، شارك أول مقطع لك، ولا تنس الإعلان عن بثك في قناته المخصصة.",
+  "goodbye": "نتمنى لك نمواً رائعاً لقناتك. ستجد مكانك محفوظاً إن قررت العودة.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام فعاليات",
+   "نظام تصويت",
+   "سجلات الإدارة"
+  ],
+  "protection": [
+   "مستوى التحقق: متوسط",
+   "فلتر الروابط: روابط القنوات فقط",
+   "حد الإرسال في قناة البث 5 ثوانٍ",
+   "منع الإعلانات غير المصرّحة"
+  ],
+  "instructions": "فعّل إشعارات البثوث عبر بوت تويتش، وانشئ تصويت مقطع الأسبوع ببوت التصويت، وعيّن رتبة ستريمر معتمد بعد مراجعة قناة المتقدم."
+ },
+ {
+  "id": 65,
+  "name": "سيرفر فايف إم تدريب الشرطة",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🎯",
+  "colors": [
+   "#1d4ed8",
+   "#030712"
+  ],
+  "description": "أكاديمية تدريب لرجال الشرطة الجدد: محاضرات، اختبارات رماية وقيادة، وتقييم أسبوعي قبل التخرج.",
+  "roles": [
+   {
+    "name": "🏛️ عميد الأكاديمية",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🎓 رئيس المدربين",
+    "color": "#e74c3c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "📋 مدرب ميداني",
+    "color": "#e67e22",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "ManageNicknames",
+     "MoveMembers",
+     "MuteMembers"
+    ]
+   },
+   {
+    "name": "🎖️ خريج دفعة",
+    "color": "#2ecc71",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🧑‍✈️ متدرب متقدم",
+    "color": "#3498db",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🔰 طالب مستجد",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 المعسكر",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🏁・بدء-التدريب",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خطوات الالتحاق",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・نظام-الأكاديمية",
+      "type": "text",
+      "readOnly": true,
+      "topic": "الحضور والانضباط",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📣・جدول-المحاضرات",
+      "type": "text",
+      "readOnly": true,
+      "topic": "مواعيد الأسبوع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "🎖️・قاعة-الخريجين",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أسماء الدفعات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "📚 المحاضرات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "⚖️・القانون-والإجراءات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أنظمة القبض والتفتيش",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📻・لغة-اللاسلكي",
+      "type": "text",
+      "readOnly": false,
+      "topic": "رموز النداء والاتصال",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚔・ايقاف-المركبات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خطوات الإيقاف الآمن",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🩹・الاسعافات-الاولية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "التعامل مع المصابين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📝・ملخصات-الدروس",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ملاحظات المتدربين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🏋️ الميدان",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎯・اختبار-الرماية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نتائج الرماية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚗・اختبار-القيادة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "القيادة الدفاعية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏃・لياقة-ميدانية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تمارين وتقييم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧪・سيناريوهات-تطبيقية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مواقف تدريبية افتراضية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🧾 التقييم",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📊・درجات-الاسبوع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تقييم المدربين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📥・طلب-اعادة-اختبار",
+      "type": "text",
+      "readOnly": false,
+      "topic": "للراسبين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     },
+     {
+      "name": "💡・مقترحات-المناهج",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تطوير المحاضرات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     }
+    ]
+   },
+   {
+    "name": "🎙️ القاعات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 قاعة المحاضرة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 ساحة التدريب 1",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 ساحة التدريب 2",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 مكتب العميد",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 هيئة التدريب",
+    "visibleTo": [
+     "🏛️ عميد الأكاديمية",
+     "🎓 رئيس المدربين",
+     "📋 مدرب ميداني"
+    ],
+    "channels": [
+     {
+      "name": "🧠・اجتماع-المدربين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "متابعة الطلاب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📋・سجل-الاكاديمية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سجلات الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) الحضور مطلوب في كل محاضرة، والغياب بدون عذر يُحتسب إنذاراً.",
+   "2) الاختبارات تُؤدى بنفسك دون مساعدة.",
+   "3) احترام المدربين وتنفيذ التعليمات فوراً.",
+   "4) لا تُمارس إجراءات الشرطة في المدينة قبل التخرج.",
+   "5) سلاح التدريب لا يُستخدم خارج الاختبارات.",
+   "6) من يتجاوز ثلاثة إنذارات يُفصل من الدفعة."
+  ],
+  "welcome": "أهلاً بالمستجد. اقرأ نظام الأكاديمية، وراجع جدول المحاضرات، وكن في القاعة قبل الموعد بخمس دقائق.",
+  "goodbye": "انتهت رحلتك في الأكاديمية. نتمنى أن نراك مجدداً ضمن دفعة قادمة.",
+  "systems": [
+   "نظام تذاكر",
+   "نظام اقتراحات",
+   "نظام فعاليات",
+   "سجلات الإدارة"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى للجميع",
+   "منع الروابط للطلاب",
+   "حد الإرسال البطيء في قنوات الدروس"
+  ],
+  "instructions": "أنشئ فعاليات المحاضرات أسبوعياً، وأعطِ رتبة خريج دفعة يدوياً بعد النجاح، وثبّت جدول المحاضرات في قناة الجدول."
+ }
+]

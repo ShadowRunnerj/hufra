@@ -18,6 +18,7 @@ namespace Hufra.Core.Discord
 
     public record Overwrite(string Id, int Type, ulong Allow, ulong Deny);
     public record RoleInfo(string Id, string Name, int Position, bool Managed);
+    public record MemberInfo(string Id, string Display, string Username, bool IsBot, List<string> Roles);
     public record ChannelInfo(string Id, string Name, int Type, string ParentId, int Position, List<Overwrite> Overwrites);
 
     /// <summary>غلاف بسيط لـ Discord REST API v10 باستخدام توكن البوت، مع إعادة المحاولة عند 429.</summary>
@@ -178,6 +179,90 @@ namespace Hufra.Core.Discord
         public Task ReorderRolesAsync(string guildId, IEnumerable<(string Id, int Position)> order, CancellationToken ct = default) =>
             SendAsync(HttpMethod.Patch, $"guilds/{guildId}/roles",
                 order.Select(o => new { id = o.Id, position = o.Position }).ToList(), "Hufra Discord Assistant", ct);
+
+        // ---------- إدارة الرومات والرتب ----------
+        public Task RenameChannelAsync(string channelId, string name, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Patch, $"channels/{channelId}", new { name }, "Hufra: rename", ct);
+
+        public Task MoveChannelAsync(string channelId, string parentId, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Patch, $"channels/{channelId}", new Dictionary<string, object> { ["parent_id"] = parentId }, "Hufra: move", ct);
+
+        public Task SetChannelPositionAsync(string channelId, int position, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Patch, $"channels/{channelId}", new { position }, "Hufra: reorder", ct);
+
+        public Task UpdateRoleAsync(string guildId, string roleId, string name, int? color, ulong? permissions, CancellationToken ct = default)
+        {
+            var body = new Dictionary<string, object>();
+            if (name != null) body["name"] = name;
+            if (color != null) body["color"] = color.Value;
+            if (permissions != null) body["permissions"] = permissions.Value.ToString();
+            return SendAsync(HttpMethod.Patch, $"guilds/{guildId}/roles/{roleId}", body, "Hufra: update role", ct);
+        }
+
+        // ---------- الأعضاء والإشراف ----------
+        public async Task<List<MemberInfo>> SearchMembersAsync(string guildId, string query, CancellationToken ct = default)
+        {
+            var e = string.IsNullOrWhiteSpace(query)
+                ? await SendAsync(HttpMethod.Get, $"guilds/{guildId}/members?limit=100", ct: ct)
+                : await SendAsync(HttpMethod.Get, $"guilds/{guildId}/members/search?limit=50&query={Uri.EscapeDataString(query.Trim())}", ct: ct);
+            var list = new List<MemberInfo>();
+            foreach (var m in e.EnumerateArray())
+            {
+                var u = m.GetProperty("user");
+                string nick = m.TryGetProperty("nick", out var n) && n.ValueKind == JsonValueKind.String ? n.GetString() : null;
+                string disp = nick ?? (u.TryGetProperty("global_name", out var g) && g.ValueKind == JsonValueKind.String ? g.GetString() : null) ?? u.GetProperty("username").GetString();
+                bool bot = u.TryGetProperty("bot", out var b) && b.ValueKind == JsonValueKind.True;
+                var roles = m.TryGetProperty("roles", out var rr) ? rr.EnumerateArray().Select(x => x.GetString()).ToList() : new List<string>();
+                list.Add(new MemberInfo(u.GetProperty("id").GetString(), disp, u.GetProperty("username").GetString(), bot, roles));
+            }
+            return list;
+        }
+
+        public Task BanMemberAsync(string guildId, string userId, string reason, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Put, $"guilds/{guildId}/bans/{userId}", new { delete_message_seconds = 0 }, reason ?? "Hufra: ban", ct);
+
+        public Task UnbanMemberAsync(string guildId, string userId, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Delete, $"guilds/{guildId}/bans/{userId}", null, "Hufra: unban", ct);
+
+        public Task KickMemberAsync(string guildId, string userId, string reason, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Delete, $"guilds/{guildId}/members/{userId}", null, reason ?? "Hufra: kick", ct);
+
+        /// <summary>كتم عضو لمدة (Timeout). minutes=0 يفك الكتم. أقصى مدة في ديسكورد 28 يوماً.</summary>
+        public Task TimeoutMemberAsync(string guildId, string userId, int minutes, string reason, CancellationToken ct = default)
+        {
+            string until = minutes <= 0 ? null : DateTime.UtcNow.AddMinutes(Math.Min(minutes, 28 * 24 * 60)).ToString("o");
+            return SendAsync(HttpMethod.Patch, $"guilds/{guildId}/members/{userId}",
+                new Dictionary<string, object> { ["communication_disabled_until"] = until }, reason ?? "Hufra: timeout", ct);
+        }
+
+        public Task AddRoleToMemberAsync(string guildId, string userId, string roleId, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Put, $"guilds/{guildId}/members/{userId}/roles/{roleId}", null, "Hufra: add role", ct);
+
+        public Task RemoveRoleFromMemberAsync(string guildId, string userId, string roleId, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Delete, $"guilds/{guildId}/members/{userId}/roles/{roleId}", null, "Hufra: remove role", ct);
+
+        public async Task<List<(string Id, string Name)>> GetBansAsync(string guildId, CancellationToken ct = default)
+        {
+            var e = await SendAsync(HttpMethod.Get, $"guilds/{guildId}/bans?limit=100", ct: ct);
+            return e.EnumerateArray().Select(b => { var u = b.GetProperty("user"); return (u.GetProperty("id").GetString(), u.GetProperty("username").GetString()); }).ToList();
+        }
+
+        // ---------- الرسائل والإعلانات ----------
+        public Task SendEmbedAsync(string channelId, string title, string description, string imageUrl, int color, bool mentionEveryone, CancellationToken ct = default)
+        {
+            var embed = new Dictionary<string, object> { ["title"] = title ?? "", ["description"] = description ?? "", ["color"] = color };
+            if (!string.IsNullOrWhiteSpace(imageUrl)) embed["image"] = new { url = imageUrl.Trim() };
+            var body = new Dictionary<string, object>
+            {
+                ["embeds"] = new[] { embed },
+                ["allowed_mentions"] = new { parse = mentionEveryone ? new[] { "everyone" } : new string[0] },
+            };
+            if (mentionEveryone) body["content"] = "@everyone";
+            return SendAsync(HttpMethod.Post, $"channels/{channelId}/messages", body, "Hufra: announcement", ct);
+        }
+
+        public Task SendMessageAsync(string channelId, string content, CancellationToken ct = default) =>
+            SendAsync(HttpMethod.Post, $"channels/{channelId}/messages", new { content, allowed_mentions = new { parse = new string[0] } }, "Hufra: message", ct);
 
         /// <summary>رابط دعوة البوت (Manage Roles + Manage Channels + View/Send + Read History)</summary>
         public static string InviteUrl(string botId) =>

@@ -21,7 +21,37 @@ namespace Hufra.App
             LoadProfileIntoUi();
             VersionText.Text = $"النسخة: {CurrentVersion}   |   اللغة: العربية";
             ProviderStatusText.Text = "تطوير: BASSAM DEV";
-            Loaded += async (_, __) => await CheckForUpdateAsync();
+            Loaded += async (_, __) => { await CheckForUpdateAsync(); await ShowNoticeAsync(); };
+        }
+
+        private Hufra.Core.Admin.AdminApi _admin;
+
+        private void Admin_Click(object sender, RoutedEventArgs e)
+        {
+            string backend = Hufra.Core.Discord.DiscordLogin.BackendUrl();
+            if (backend == null) { MessageBox.Show("خادم حُفرة غير مضبوط.", "حُفرة"); return; }
+            if (_admin == null || !_admin.LoggedIn)
+            {
+                var api = new Hufra.Core.Admin.AdminApi(backend);
+                var dlg = new AdminLoginWindow(api) { Owner = this };
+                if (dlg.ShowDialog() != true) return;
+                _admin = api;
+            }
+            PageTitleText.Text = "الإدارة";
+            MainContent.Content = new AdminView(_admin);
+        }
+
+        /// <summary>إشعار عام من الأدمن: يظهر مرة واحدة لكل إشعار جديد</summary>
+        private async System.Threading.Tasks.Task ShowNoticeAsync()
+        {
+            string backend = Hufra.Core.Discord.DiscordLogin.BackendUrl();
+            if (backend == null) return;
+            var n = await Hufra.Core.Admin.AdminApi.GetNoticeAsync(backend);
+            if (n == null) return;
+            string key = n.Value.Id.ToString();
+            if (AppSettingsStore.GetSeenNotice() == key) return;
+            MessageBox.Show(n.Value.Text, "🔔 " + n.Value.Title, MessageBoxButton.OK, MessageBoxImage.Information);
+            AppSettingsStore.SetSeenNotice(key);
         }
 
         private void SidebarDiscord_Click(object sender, RoutedEventArgs e) =>
@@ -168,6 +198,8 @@ namespace Hufra.App
                 "Home" => NavHome,
                 "Support" => NavSupport,
                 "Discord" => NavDiscord,
+                "Servers" => NavServers,
+                "Commands" => NavCommands,
                 "Updates" => NavUpdates,
                 "Settings" => NavSettings,
                 _ => null,
@@ -188,6 +220,8 @@ namespace Hufra.App
                     "Home" => "الرئيسية",
                     "Support" => "الدعم والمعلومات",
                     "Discord" => "بوت الديسكورد",
+                    "Servers" => "سيرفراتي",
+                    "Commands" => "أوامر البوت",
                     "Updates" => "التحديثات والتنزيل",
                     "Settings" => "الإعدادات",
                     _ => PageTitleText.Text,
@@ -199,6 +233,8 @@ namespace Hufra.App
                 "Home" => new HomeView(),
                 "Support" => new SupportView(),
                 "Discord" => new DiscordBotView(),
+                "Servers" => new MyServersView(),
+                "Commands" => new BotCommandsView(),
                 "Updates" => new UpdatesView(),
                 "Settings" => new SettingsView(),
                 _ => MainContent.Content,

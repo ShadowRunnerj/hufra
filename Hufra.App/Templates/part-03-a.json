@@ -1,0 +1,1872 @@
+[
+ {
+  "id": 36,
+  "name": "سيرفر ألعاب تنافسية",
+  "category": "الألعاب والقيمنق",
+  "icon": "🏆",
+  "colors": [
+   "#5b21b6",
+   "#0a0412"
+  ],
+  "description": "مجتمع للاعبين التنافسيين: بطولات وسكرمات وتحليل ريبلاي ولجنة تحكيم تضمن منافسة عادلة.",
+  "roles": [
+   {
+    "name": "🏆 رئيس الدوري",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "⚖️ لجنة التحكيم",
+    "color": "#e74c3c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "📊 محلل البطولات",
+    "color": "#3498db",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🥇 بطل موسم",
+    "color": "#f39c12",
+    "hoist": true,
+    "permissions": [
+     "ManageEvents",
+     "CreatePublicThreads",
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker"
+    ]
+   },
+   {
+    "name": "🔥 لاعب نخبة",
+    "color": "#e67e22",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🎯 متنافس مسجّل",
+    "color": "#9b59b6",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "🎮 لاعب",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 البوابة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "👋・بوابة-المتنافسين",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أهلاً بك في ساحة المنافسة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・لائحة-المنافسة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "قواعد اللعب النظيف والتحكيم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・أخبار-الموسم",
+      "type": "text",
+      "readOnly": true,
+      "topic": "مواعيد البطولات والتحديثات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "🗓️・جدول-المباريات",
+      "type": "text",
+      "readOnly": true,
+      "topic": "مواعيد كل جولة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🏆 البطولات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📝・تسجيل-الفرق",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سجّل فريقك قبل إغلاق الباب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧩・قرعة-البطولة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "نتائج القرعة والمجموعات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📈・نتائج-الجولات",
+      "type": "text",
+      "readOnly": true,
+      "topic": "النتائج الرسمية بعد اعتمادها",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🥇・قاعة-الأبطال",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أبطال المواسم السابقة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚨・اعتراض-على-النتيجة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اعتراض مرفق بالدليل خلال ساعة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎯 التدريب والتحليل",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🧠・تحليل-الريبلاي",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ارفع مقطعك واطلب رأي المحللين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📉・الميتا-والباتشات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش التحديثات وتغيّر الميتا",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔎・البحث-عن-سكرم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ابحث عن فريق تدريب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎬・أفضل-اللقطات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "لقطات الجولات الحاسمة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "💬 المجتمع",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・سوالف-المتنافسين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "دردشة خارج أجواء الجدية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・اقتراحات-الدوري",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقترح تطويراً للبطولات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・تذاكر-التحكيم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تواصل خاص مع اللجنة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 غرف المنافسة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 غرفة التسخين",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "⚔️ سكرم 1",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "⚔️ سكرم 2",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎙️ بث المباراة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "⚖️ غرفة التحكيم",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 اللجنة",
+    "visibleTo": [
+     "🏆 رئيس الدوري",
+     "⚖️ لجنة التحكيم",
+     "📊 محلل البطولات"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-اللجنة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قرارات العقوبات والتحكيم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・نقاش-التحكيم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مداولات القضايا المعلّقة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع اللجنة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) اللعب النظيف شرط أساسي، والغش أو الاستعانة ببرامج مساعدة يعني الإقصاء النهائي.",
+   "2) الحضور قبل موعد المباراة بعشر دقائق، والتأخر أكثر من ربع ساعة يُعد انسحاباً.",
+   "3) أي اعتراض على نتيجة يُقدَّم في قناة الاعتراض مع مقطع كامل خلال ساعة.",
+   "4) قرار لجنة التحكيم نهائي بعد مراجعة الأدلة ولا يُناقش في الشات العام.",
+   "5) يُمنع التلاعب بالنتائج أو الاتفاق المسبق على فوز فريق.",
+   "6) احترم الخصم قبل المباراة وبعدها، والتقليل من الخصم ممنوع."
+  ],
+  "welcome": "أهلاً بك في الساحة. سجّل فريقك من قناة التسجيل، واقرأ اللائحة قبل أول مباراة، وراجع الجدول لتعرف موعد جولتك. نراك على منصة التتويج.",
+  "goodbye": "غادرتنا ساحة المنافسة، ونتمنى لك التوفيق في بطولاتك القادمة. بابنا مفتوح متى ما اشتقت للتحدي.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام فعاليات",
+   "نظام تصويت"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "منع الروابط الخارجية عدا قناة اللقطات",
+   "فحص الحسابات الجديدة قبل التسجيل في البطولات"
+  ],
+  "instructions": "أنشئ رسالة تسجيل بزر في قناة تسجيل-الفرق، وفعّل أحداث السيرفر لجدول المباريات، واربط سجل-اللجنة بسجلات العقوبات، وثبّت لائحة المنافسة في بوابة-المتنافسين."
+ },
+ {
+  "id": 37,
+  "name": "سيرفر ألعاب إندي",
+  "category": "الألعاب والقيمنق",
+  "icon": "🌱",
+  "colors": [
+   "#4c1d95",
+   "#100a1c"
+  ],
+  "description": "مجتمع لعشاق ألعاب الإندي: اكتشاف جواهر خفية، مراجعات، دعم المطورين المستقلين وتجارب مشتركة.",
+  "roles": [
+   {
+    "name": "🌱 أمين المجتمع",
+    "color": "#2ecc71",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🧭 دليل الجواهر",
+    "color": "#1abc9c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🎨 فنان الإندي",
+    "color": "#e91e63",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "💎 كاشف جواهر",
+    "color": "#00bcd4",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "🛠️ مطوّر مستقل",
+    "color": "#ff9800",
+    "hoist": false,
+    "permissions": [
+     "ManageWebhooks",
+     "ManageGuildExpressions",
+     "ManageEvents",
+     "EmbedLinks",
+     "AttachFiles"
+    ]
+   },
+   {
+    "name": "📔 مراجع",
+    "color": "#8e44ad",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🕹️ لاعب إندي",
+    "color": "#78909c",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 المدخل",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "👋・مرحباً-بالمستكشفين",
+      "type": "text",
+      "readOnly": true,
+      "topic": "بداية رحلتك مع الألعاب المستقلة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・ميثاق-المجتمع",
+      "type": "text",
+      "readOnly": true,
+      "topic": "احترام المطورين أولاً",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・إشراقات-الأسبوع",
+      "type": "text",
+      "readOnly": true,
+      "topic": "إصدارات وتخفيضات جديدة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     }
+    ]
+   },
+   {
+    "name": "💎 الاكتشافات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💎・جوهرة-اليوم",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقترح لعبة مغمورة تستحق التجربة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🆕・إصدارات-قادمة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "ألعاب إندي مرتقبة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧩・ألغاز-ومغامرات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش ألعاب الألغاز والسرد",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🕹️・بلاتفورمر-وروغ-لايك",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قنوات لأنماط الإندي المفضلة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎵・موسيقى-الألعاب",
+      "type": "text",
+      "readOnly": false,
+      "topic": "الأصوات التي علقت في الذاكرة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "📔 المراجعات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📔・مراجعات-اللاعبين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اكتب مراجعتك بدون حرق",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "⚠️・تحذير-حرق",
+      "type": "text",
+      "readOnly": false,
+      "topic": "للنقاش المفتوح على القصة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏅・ترشيحات-المجتمع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ترشيحات نهاية الشهر",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🛠️ ركن المطورين",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🛠️・عرض-مشروعك",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ابتكر وشارك بنسخة تجريبية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🐞・تجارب-وبلاغات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ملاحظات للمطورين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎨・فن-البكسل",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أعمال فنية بأسلوب البكسل",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "💬 الدردشة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・استراحة-المقهى",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سوالف عامة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・اقتراحات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تطوير السيرفر",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・دعم-المطورين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تواصل رسمي مع الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 الصوتيات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 جلسة لعب هادئة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة التجارب",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎧 ليلة اكتشاف",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 الكواليس",
+    "visibleTo": [
+     "🌱 أمين المجتمع",
+     "🧭 دليل الجواهر"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-الكواليس",
+      "type": "text",
+      "readOnly": false,
+      "topic": "إجراءات الإشراف",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・اجتماع-الدليل",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش داخلي للفريق",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع الفريق",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) احترم المطورين المستقلين، فالنقد البنّاء مقبول والهجوم الشخصي مرفوض.",
+   "2) ضع تحذير حرق قبل أي تفاصيل قصصية وغلّفها بوسم الإخفاء.",
+   "3) الترويج للعبتك مسموح في ركن المطورين فقط وبحد أقصى مرة أسبوعياً.",
+   "4) لا تشارك نسخاً مقرصنة أو مفاتيح مسروقة من أي لعبة.",
+   "5) المراجعات تعبّر عن تجربتك الشخصية ولا تُنسخ من مواقع أخرى.",
+   "6) مناقشة الألعاب التجارية الكبرى مرحّب بها بشرط ألا تطغى على الإندي."
+  ],
+  "welcome": "أهلاً في مجتمع الجواهر المستقلة. عرّف بنفسك، وشاركنا آخر لعبة أبهرتك، ولا تنسَ أن تقرأ الميثاق لتعرف كيف نحافظ على جو لطيف للمطورين واللاعبين.",
+  "goodbye": "شكراً على الوقت الذي قضيته بيننا. نتمنى أن تكون وجدت لعبة تحبها، ونحن هنا إن أردت العودة لاكتشاف المزيد.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام تصويت",
+   "نظام رتب تلقائية"
+  ],
+  "protection": [
+   "مستوى التحقق: متوسط",
+   "فلتر المحتوى: فحص الأعضاء بلا رتب",
+   "حد الروابط: رابط واحد للأعضاء الجدد",
+   "حجب الروابط المختصرة"
+  ],
+  "instructions": "فعّل رتبة لاعب إندي تلقائياً عند الانضمام، وأنشئ تصويتاً شهرياً في ترشيحات-المجتمع، وأعطِ رتبة مطوّر مستقل بعد التحقق من مشروعه عبر قناة دعم-المطورين."
+ },
+ {
+  "id": 38,
+  "name": "سيرفر ألعاب تاريخية",
+  "category": "الألعاب والقيمنق",
+  "icon": "🏰",
+  "colors": [
+   "#581c87",
+   "#120a14"
+  ],
+  "description": "سيرفر لمحبي الألعاب ذات الخلفية التاريخية: حضارات وحروب قديمة وإمبراطوريات مع نقاشات وبطولات.",
+  "roles": [
+   {
+    "name": "🏰 سلطان المجلس",
+    "color": "#d4a017",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "📜 كبير المؤرخين",
+    "color": "#c0392b",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "⚔️ قائد الحملات",
+    "color": "#7f8c8d",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🛡️ فارس",
+    "color": "#2980b9",
+    "hoist": false,
+    "permissions": [
+     "ManageEvents",
+     "CreatePublicThreads",
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker"
+    ]
+   },
+   {
+    "name": "🏺 منقّب",
+    "color": "#d35400",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "📖 كاتب سجلات",
+    "color": "#16a085",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🧑‍🌾 رعوي",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 بوابة القلعة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🚪・أبواب-القلعة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "ترحيب بالقادمين الجدد",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・مرسوم-المجلس",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أنظمة المجلس",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・منشور-السلطان",
+      "type": "text",
+      "readOnly": true,
+      "topic": "إعلانات المجلس",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     }
+    ]
+   },
+   {
+    "name": "⚔️ ألعاب العصور",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🏛️・الحضارات-والإمبراطوريات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ألعاب بناء الإمبراطوريات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗡️・العصور-الوسطى",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ألعاب الفرسان والحصون",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🛶・الفتوحات-والبحار",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ألعاب الاستكشاف والبحرية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧮・ألعاب-التخطيط",
+      "type": "text",
+      "readOnly": false,
+      "topic": "حرب الأدوار والاستراتيجيات الكبرى",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗺️・خرائط-المعارك",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تحليل المعارك المشهورة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "📖 التاريخ الحقيقي",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📖・حقيقة-أم-خيال",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مقارنة اللعبة بالتاريخ",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📚・مصادر-ومراجع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "كتب ومقالات موثوقة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏺・آثار-وعمارة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "لقطات من مواقع تاريخية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧐・سؤال-المؤرخ",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اسأل خبراء التاريخ",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎮 جلسات اللعب",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎯・تشكيل-الحملات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اجمع فريقاً لحملة جديدة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏆・معارك-الأسبوع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "بطولة أسبوعية مصغرة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "💬・ساحة-القلعة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "حديث عام",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・رسائل-للمجلس",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・شكوى-للديوان",
+      "type": "text",
+      "readOnly": false,
+      "topic": "بلاغات خاصة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 القاعات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔊 قاعة العرش",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 ميدان المعركة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 خيمة التخطيط",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 مكتبة المؤرخين",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 ديوان السلطان",
+    "visibleTo": [
+     "🏰 سلطان المجلس",
+     "📜 كبير المؤرخين",
+     "⚔️ قائد الحملات"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-الديوان",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مخالفات وقرارات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・مجلس-الوزراء",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع الديوان",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) لا نقاش سياسياً معاصراً؛ التاريخ يُناقش بروح علمية بعيداً عن التعصب.",
+   "2) عند ذكر معلومة تاريخية اذكر مصدرك قدر الإمكان.",
+   "3) السخرية من الأديان أو الشعوب أو الحضارات ممنوعة تماماً.",
+   "4) حرق نتائج الحملات الجماعية دون إذن أصحابها ممنوع.",
+   "5) لا تُنشر صور محتوى مقرصن من الألعاب أو الكتب.",
+   "6) تعلّم من المؤرخين ولا تتجادل بحدة؛ النقاش يُحسم بالدليل."
+  ],
+  "welcome": "أهلاً بك في قلعتنا. اجتز البوابة وقدّم نفسك للمجلس، واختر لعبتك التاريخية المفضلة، ثم شارك في معارك الأسبوع. التاريخ يُلعب هنا بحب.",
+  "goodbye": "رحلت عن القلعة وبقيت الذكرى. نتمنى لك مغامرات موفقة عبر العصور، وأبواب المجلس مفتوحة لعودتك.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام فعاليات",
+   "نظام مسابقات"
+  ],
+  "protection": [
+   "مستوى التحقق: متوسط",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "منع روابط الدعوات",
+   "تحديد سرعة الكتابة في قناة الحقيقة أم خيال"
+  ],
+  "instructions": "أنشئ حدث معارك الأسبوع كل جمعة، وثبّت مرسوم المجلس، وأضف رتبة منقّب لمن يشارك في قناة المصادر، وراجع قناة شكوى-للديوان يومياً."
+ },
+ {
+  "id": 39,
+  "name": "سيرفر ألعاب زومبي",
+  "category": "الألعاب والقيمنق",
+  "icon": "🧟",
+  "colors": [
+   "#3f0d2e",
+   "#0a0a0c"
+  ],
+  "description": "ملجأ لهواة ألعاب الزومبي: خطط بقاء وتشكيل فرق مواجهة الجثث وتبادل الذخيرة والتكتيكات.",
+  "roles": [
+   {
+    "name": "🧟 زعيم الملجأ",
+    "color": "#8bc34a",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🔫 قائد الدوريات",
+    "color": "#f44336",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🩹 مسعف الملجأ",
+    "color": "#26c6da",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🪓 صياد الجثث",
+    "color": "#ff7043",
+    "hoist": false,
+    "permissions": [
+     "ManageEvents",
+     "CreatePublicThreads",
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker"
+    ]
+   },
+   {
+    "name": "📻 مشغّل اللاسلكي",
+    "color": "#ab47bc",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "🎒 ناجٍ",
+    "color": "#9e9d24",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🦠 مصاب جديد",
+    "color": "#90a4ae",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 نقطة التفتيش",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🚧・نقطة-التفتيش",
+      "type": "text",
+      "readOnly": true,
+      "topic": "فحص القادمين الجدد",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・قوانين-الملجأ",
+      "type": "text",
+      "readOnly": true,
+      "topic": "قواعد النجاة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・نشرة-اللاسلكي",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أخبار الموجات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     }
+    ]
+   },
+   {
+    "name": "🧟 ميادين الجثث",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🧠・تكتيك-الاشتباك",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خطط مواجهة الموجات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔫・ترسانة-الأسلحة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تقييم الأسلحة والترقيات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏚️・خرائط-النجاة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أفضل أماكن الاختباء",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎯・تحديات-الموجات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أرقام قياسية للنجاة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📸・لقطات-الدمار",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أقوى لحظات المواجهة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🧰 المؤن والتجهيزات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🥫・مخزن-المؤن",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تبادل موارد وأمور أخرى",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧪・وصفات-الصنع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "وصفات الصناعة والإنعاش",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🪖・بحث-عن-فريق",
+      "type": "text",
+      "readOnly": false,
+      "topic": "فريق من 4 للهجوم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "💬 داخل الملجأ",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・سوالف-الناجين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "حديث عام",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・أفكار-للملجأ",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・نداء-استغاثة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مشاكل وتذاكر",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     },
+     {
+      "name": "😱・قصص-الرعب",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أغرب ما حدث لك",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔊 الاتصالات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📻 غرفة اللاسلكي",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 فريق الهجوم 1",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 فريق الهجوم 2",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة الاستراحة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 غرفة القيادة",
+    "visibleTo": [
+     "🧟 زعيم الملجأ",
+     "🔫 قائد الدوريات",
+     "🩹 مسعف الملجأ"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-القيادة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "إجراءات الإشراف",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・خطط-القيادة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش خاص",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع القيادة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) السلاح الوحيد في الدردشة هو الذكاء؛ لا إساءة أو تنمّر على أي ناجٍ.",
+   "2) لا تنشر صوراً دموية حقيقية؛ الألعاب فقط.",
+   "3) لا حرق لمفاجآت الألعاب في القنوات العامة.",
+   "4) استخدم قناة بحث-عن-فريق لطلب اللاعبين ولا تكرر الطلب كل خمس دقائق.",
+   "5) تبادل المؤن يتم بنزاهة، والغش في التبادل يعني تجميد الحساب.",
+   "6) ممنوع بيع الحسابات أو العملات الافتراضية داخل السيرفر."
+  ],
+  "welcome": "وصلت إلى آخر ملجأ آمن! مرّ على نقطة التفتيش، اقرأ قوانين النجاة، وانضم إلى فريق للهجوم. من يبقَ حياً يربح الصدارة.",
+  "goodbye": "غادرت الملجأ وحيداً، ونرجو أن تنجو من الموجة القادمة. ملجأنا ما زال بابه مفتوحاً لك.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام فعاليات",
+   "نظام رتب تلقائية"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "حظر مرفقات تنفيذية",
+   "فحص عمر الحساب أقل من يومين"
+  ],
+  "instructions": "أضف رتبة مصاب جديد تلقائياً، وأعطِ رتبة ناجٍ بعد التفاعل في قناة سوالف-الناجين، وأنشئ فعالية موجات أسبوعية في أحداث السيرفر."
+ },
+ {
+  "id": 40,
+  "name": "سيرفر ألعاب عسكرية",
+  "category": "الألعاب والقيمنق",
+  "icon": "🪖",
+  "colors": [
+   "#312e81",
+   "#06060d"
+  ],
+  "description": "مجتمع ألعاب عسكرية تكتيكية: وحدات وفرق وتخطيط عمليات ومحاكاة قتال بروح الانضباط.",
+  "roles": [
+   {
+    "name": "🎖️ قائد الفيلق",
+    "color": "#e6b800",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "⭐ ضابط الأركان",
+    "color": "#c62828",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🧭 قائد الكتيبة",
+    "color": "#1565c0",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🪖 رقيب أول",
+    "color": "#2e7d32",
+    "hoist": false,
+    "permissions": [
+     "ManageEvents",
+     "CreatePublicThreads",
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker"
+    ]
+   },
+   {
+    "name": "🎯 قنّاص",
+    "color": "#6a1b9a",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "📡 مشغّل راديو",
+    "color": "#00838f",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🔰 مجنّد",
+    "color": "#757575",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 مقر التجنيد",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔰・مكتب-التجنيد",
+      "type": "text",
+      "readOnly": true,
+      "topic": "استقبال الجنود الجدد",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・لائحة-الانضباط",
+      "type": "text",
+      "readOnly": true,
+      "topic": "القواعد العسكرية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・بيان-القيادة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أوامر وإعلانات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     }
+    ]
+   },
+   {
+    "name": "🎖️ العمليات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🗺️・خطط-العمليات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تخطيط المهام الأسبوعية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📋・أوامر-اليوم",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أوامر اليوم التشغيلية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📝・تقارير-المهام",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تقرير بعد كل عملية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧭・تشكيل-الوحدات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "توزيع الجنود",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏅・الأوسمة-والرتب",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ترقيات وأوسمة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎯 التدريب",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎓・دورات-التدريب",
+      "type": "text",
+      "readOnly": false,
+      "topic": "جدول المعسكرات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔫・عتاد-وسلاح",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تحليل الأسلحة والإضافات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗒️・دروس-تكتيكية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "شروحات مواقع وحركة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📺・مراجعة-اللقطات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مراجعة أداء الفرق",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "💬 معسكر الراحة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・كانتين-المعسكر",
+      "type": "text",
+      "readOnly": false,
+      "topic": "دردشة عامة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・مقترحات-الجنود",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・طلب-إذن",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مراسلة القيادة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 غرف الاتصال",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📡 قناة القيادة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 كتيبة ألفا",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 كتيبة براڤو",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة الإحاطة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 الأركان",
+    "visibleTo": [
+     "🎖️ قائد الفيلق",
+     "⭐ ضابط الأركان",
+     "🧭 قائد الكتيبة"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-الأركان",
+      "type": "text",
+      "readOnly": false,
+      "topic": "محاسبات وقرارات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・مجلس-الأركان",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مداولات سرية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع الأركان",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) الالتزام بسلسلة القيادة، وأوامر القائد تُنفَّذ أثناء العمليات وتُناقش بعدها.",
+   "2) الحضور الإلزامي لعمليتين شهرياً على الأقل أو تقديم عذر مسبق.",
+   "3) استخدم المصطلحات العسكرية الرسمية على قناة الراديو وتجنب الثرثرة.",
+   "4) يُمنع نقل خطط العمليات خارج السيرفر.",
+   "5) لا يجوز الغش أو استخدام برامج مساعدة في التدريبات أو العمليات.",
+   "6) احترام الرتب واجب، والاعتراض بالطرق الرسمية فقط."
+  ],
+  "welcome": "مرحباً بالمجنّد الجديد! توجّه لمكتب التجنيد، اقرأ لائحة الانضباط، ثم سجّل حضورك في أول تدريب. طريق الرتب يبدأ بخطوة منضبطة.",
+  "goodbye": "سُرّحت من الخدمة ونشكرك على ما قدّمته للوحدة. نتمنى لك التوفيق ونرحّب بعودتك متى شئت.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام تقديمات",
+   "نظام فعاليات"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "منع الروابط للأعضاء الجدد",
+   "طلب موافقة يدوية قبل منح الرتب"
+  ],
+  "instructions": "اربط نموذج التجنيد بقناة مكتب-التجنيد، وأنشئ حدث عمليات أسبوعياً، وأعطِ رتبة مجنّد تلقائياً، وراجع سجل-الأركان بعد كل ترقية."
+ }
+]

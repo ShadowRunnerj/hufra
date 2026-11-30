@@ -1,0 +1,1900 @@
+[
+ {
+  "id": 41,
+  "name": "سيرفر فايف إم رول بلاي",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🎭",
+  "colors": [
+   "#6d28d9",
+   "#07030f"
+  ],
+  "description": "مدينة رول بلاي متكاملة: هويات وشخصيات وقصص ومواطنون يعيشون أدوارهم بقوانين واضحة وإدارة منظمة.",
+  "roles": [
+   {
+    "name": "🏙️ عمدة المدينة",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🛠️ مجلس الإدارة",
+    "color": "#e74c3c",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🎭 مشرف الأدوار",
+    "color": "#3498db",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🪪 مواطن موثّق",
+    "color": "#2ecc71",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🎬 صانع قصص",
+    "color": "#e91e63",
+    "hoist": false,
+    "permissions": [
+     "ManageEvents",
+     "CreatePublicThreads",
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker"
+    ]
+   },
+   {
+    "name": "🧳 مقيم جديد",
+    "color": "#ff9800",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "🚪 زائر",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 بوابة المدينة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🚪・بوابة-المدينة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "ابدأ رحلتك داخل المدينة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・دستور-المدينة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "قوانين الرول بلاي الأساسية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・نشرة-العمدة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أخبار المدينة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "📡・حالة-السيرفر",
+      "type": "text",
+      "readOnly": true,
+      "topic": "متصل أو صيانة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🪪 الهوية والدخول",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🪪・استخراج-الهوية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قدّم اسم شخصيتك وعمرها",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📖・سيرة-الشخصية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اكتب قصة شخصيتك",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "✅・نتائج-القبول",
+      "type": "text",
+      "readOnly": true,
+      "topic": "قرارات المراجعة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧳・دليل-الوافد",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خطوات أول يوم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎬 حياة المدينة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎬・قصص-المدينة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قصص ومشاهد من اللعب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📸・لقطات-المواطنين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "صور من داخل اللعبة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏘️・حي-السكن",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أخبار العقارات والجيران",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📰・صحيفة-المدينة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أخبار ومقالات داخل الدور",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧩・أفكار-أحداث",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقترح حدثاً للمدينة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "💬 خارج الدور",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・خارج-الدور",
+      "type": "text",
+      "readOnly": false,
+      "topic": "دردشة OOC",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・مقترحات-المدينة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・تذاكر-المدينة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مشاكل واستفسارات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 الصوتيات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "⏳ انتظار الدخول",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 مقهى المدينة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة السوالف",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎙️ مقابلة الهوية",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 مجلس الإدارة",
+    "visibleTo": [
+     "🏙️ عمدة المدينة",
+     "🛠️ مجلس الإدارة",
+     "🎭 مشرف الأدوار"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-المجلس",
+      "type": "text",
+      "readOnly": false,
+      "topic": "الإجراءات والعقوبات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・شؤون-المواطنين",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مراجعة الشكاوى",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع المجلس",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) خارج الدور (OOC) يُكتب بين قوسين أو في قنوات OOC فقط، ولا يُخلط مع الدور.",
+   "2) الشخصية يجب أن تكون واقعية ولها قصة وخلفية معتمدة قبل اللعب.",
+   "3) ممنوع القتل العشوائي أو التخريب بلا سبب درامي مقنع.",
+   "4) لا تستخدم معلومات من خارج اللعبة لصالح شخصيتك.",
+   "5) احترم اللاعبين أثناء الدور، والإساءة الحقيقية تنتهي بالطرد.",
+   "6) أي اعتراض على قرار إداري يتم عبر التذاكر فقط."
+  ],
+  "welcome": "مرحباً بك في المدينة! خذ دورك في بوابة الهوية، اكتب قصة شخصيتك، وبعد القبول ادخل الأحداث وابدأ بعيش دورك. قصتك تبدأ الآن.",
+  "goodbye": "تركت المدينة بعد أن كتبت فيها فصلاً من قصتك. نتمنى أن تعود يوماً لتواصل الرواية.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام تقديمات",
+   "نظام رتب تلقائية"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "حظر روابط الدعوات",
+   "منع الإشارة الجماعية لغير الإدارة"
+  ],
+  "instructions": "اربط نموذج استخراج-الهوية بقناة نتائج-القبول، وأعطِ رتبة زائر عند الدخول ومواطن موثّق عند القبول، وثبّت دستور-المدينة وحالة-السيرفر."
+ },
+ {
+  "id": 42,
+  "name": "سيرفر فايف إم واقعي",
+  "category": "فايف إم ورول بلاي",
+  "icon": "📖",
+  "colors": [
+   "#5b21b6",
+   "#0a0414"
+  ],
+  "description": "مجتمع فايف إم واقعي صارم: قوانين FRP وNLR وRDM مطبّقة ونظام مخالفات ونقاط يحمي واقعية اللعب.",
+  "roles": [
+   {
+    "name": "⚖️ مدير الواقعية",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🔍 محقق المخالفات",
+    "color": "#c0392b",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "📝 مراقب الجودة",
+    "color": "#2980b9",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🧑‍⚖️ حكم الحالات",
+    "color": "#16a085",
+    "hoist": false,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MuteMembers",
+     "MoveMembers",
+     "ManageThreads",
+     "ManageEvents"
+    ]
+   },
+   {
+    "name": "✅ لاعب موثوق",
+    "color": "#27ae60",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "⚠️ تحت المراقبة",
+    "color": "#e67e22",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "🎮 لاعب جديد",
+    "color": "#95a5a6",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 المدخل",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🚪・مدخل-الواقعية",
+      "type": "text",
+      "readOnly": true,
+      "topic": "استقبال اللاعبين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📖・كتاب-القوانين",
+      "type": "text",
+      "readOnly": true,
+      "topic": "القوانين الكاملة وشروحها",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・إعلانات-الواقعية",
+      "type": "text",
+      "readOnly": true,
+      "topic": "تحديثات القوانين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     }
+    ]
+   },
+   {
+    "name": "⚖️ القانون الواقعي",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🚫・شرح-FRP",
+      "type": "text",
+      "readOnly": true,
+      "topic": "لا تتصرف بما يخالف الواقع",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "♻️・شرح-NLR",
+      "type": "text",
+      "readOnly": true,
+      "topic": "قاعدة نسيان الموت",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚗・شرح-VDM-و-RDM",
+      "type": "text",
+      "readOnly": true,
+      "topic": "تعريف القتل العشوائي",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📘・أمثلة-تطبيقية",
+      "type": "text",
+      "readOnly": true,
+      "topic": "حالات حقيقية مع الحكم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔍 المخالفات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📨・تقديم-شكوى",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اشتكِ على لاعب بالدليل",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔎・متابعة-الشكاوى",
+      "type": "text",
+      "readOnly": true,
+      "topic": "حالة كل شكوى",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "⚠️・سجل-المخالفات-العام",
+      "type": "text",
+      "readOnly": true,
+      "topic": "مخالفات معتمدة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧾・اعتراض-على-عقوبة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اطلب مراجعة العقوبة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎮 داخل الدور",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎬・لقطات-واقعية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أفضل مشاهد الواقعية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧠・نصائح-الأدوار",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تعلّم الأداء الصحيح",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "💬・دردشة-خارجية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "حديث OOC",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・اقتراحات-الواقعية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تطوير القوانين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・تذاكر-الأحكام",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تواصل مباشر",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 الصوتيات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "⏳ قاعة الانتظار",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة الشرح",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 جلسة الصلح",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎧 مراقبة الأدلة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 غرفة القضاء",
+    "visibleTo": [
+     "⚖️ مدير الواقعية",
+     "🔍 محقق المخالفات",
+     "📝 مراقب الجودة"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-الأحكام",
+      "type": "text",
+      "readOnly": false,
+      "topic": "كل الأحكام الصادرة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・غرفة-المداولة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش القضايا",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 جلسة المحكمة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) الواقعية أولاً: لا تقم بحركات مستحيلة في الواقع (قفز من مباني عالية دون إصابة).",
+   "2) قاعدة NLR: بعد موت شخصيتك تنسى كل ما سبق الموت لمدة محددة.",
+   "3) VDM وRDM ممنوعان، والقتل يحتاج سبباً درامياً وتفاعلاً كافياً.",
+   "4) شكاوى اللاعبين تُرفق بمقطع واضح وإلا تُرفض مباشرة.",
+   "5) الكذب على الإدارة أو تزوير الأدلة يؤدي لإقصاء نهائي.",
+   "6) ثلاث مخالفات موثقة خلال 30 يوماً تعني مراجعة العضوية."
+  ],
+  "welcome": "أهلاً بك في مجتمع الواقعية. اقرأ كتاب القوانين بتمعّن، واحضر جلسة الشرح، وبعدها تحصل على رتبة لاعب موثوق. الواقعية هي ما يميزنا.",
+  "goodbye": "غادرت مجتمع الواقعية. نتمنى لك لعباً ممتعاً، وإن عدت فستجد القوانين كما هي بانتظارك.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام بلاغات",
+   "نظام تقديمات"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "حظر الروابط الخارجية خارج قناة الأدلة",
+   "تأخير الكتابة في قناة الشكاوى"
+  ],
+  "instructions": "اربط نموذج تقديم-شكوى بنظام البلاغات، وفعّل أحداث لجلسة الشرح الأسبوعية، وأعطِ رتبة تحت المراقبة يدوياً لمن لديه مخالفتان."
+ },
+ {
+  "id": 43,
+  "name": "سيرفر فايف إم سعودي",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🇸🇦",
+  "colors": [
+   "#14532d",
+   "#070b0a"
+  ],
+  "description": "مدينة فايف إم سعودية: لهجة وأجواء محلية ومجلس وأحياء ومناسبات مع قوانين تحترم قيمنا.",
+  "roles": [
+   {
+    "name": "🦅 صاحب السمو",
+    "color": "#1abc9c",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🛡️ أمير الإدارة",
+    "color": "#c0392b",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🧣 شيخ المجلس",
+    "color": "#d4a017",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🏠 مواطن أصيل",
+    "color": "#27ae60",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🕌 ضيف كريم",
+    "color": "#16a085",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "🐪 وافد جديد",
+    "color": "#bdc3c7",
+    "hoist": false,
+    "permissions": [
+     "ManageEvents",
+     "CreatePublicThreads",
+     "EmbedLinks",
+     "AttachFiles",
+     "PrioritySpeaker"
+    ]
+   },
+   {
+    "name": "🚶 عابر سبيل",
+    "color": "#7f8c8d",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 حياك الله",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🌴・حياك-الله",
+      "type": "text",
+      "readOnly": true,
+      "topic": "ترحيب بالقادمين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・نظام-المدينة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "الأنظمة والقوانين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・إعلانات-الديرة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أخبار المدينة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     },
+     {
+      "name": "🕌・أوقات-الصلاة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "تنبيه أوقات الصلاة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🏠 المجلس",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "☕・مجلس-السوالف",
+      "type": "text",
+      "readOnly": false,
+      "topic": "سوالف عامة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "🍽️・مندي-وكبسة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "وجبات وقصص مطاعم المدينة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🎭・قصص-الشخصيات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قصص شخصياتكم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🌅・تصوير-الرياض-وجدة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "صور المدن داخل اللعبة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🏙️ أحياء المدينة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🏙️・حي-العليا",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أخبار الحي والوظائف",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🌊・حي-الكورنيش",
+      "type": "text",
+      "readOnly": false,
+      "topic": "السواحل والمقاهي",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏜️・حي-الصحراء",
+      "type": "text",
+      "readOnly": false,
+      "topic": "التخييم والدباب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏘️・ديوانية-الشباب",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ملتقى الشباب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "📝 الإجراءات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🪪・تسجيل-الهوية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قدّم هويتك السعودية داخل الدور",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "💡・اقتراحات-الديرة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・تذكرة-الديوان",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مراجعة الإدارة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     },
+     {
+      "name": "🔔・بلاغات-المخالفات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "بلاغات القوانين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔊 المجالس الصوتية",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "☕ مجلس الشيوخ",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 ديوانية",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 صحراء الدباب",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "⏳ انتظار الدخول",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 الديوان",
+    "visibleTo": [
+     "🦅 صاحب السمو",
+     "🛡️ أمير الإدارة",
+     "🧣 شيخ المجلس"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-الديوان",
+      "type": "text",
+      "readOnly": false,
+      "topic": "إجراءات وقرارات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・مجلس-الإدارة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش خاص",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع الديوان",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) احترام الدين والقيم والعادات السعودية واجب، وأي تجاوز يُعاقب فوراً.",
+   "2) يُلزم الحديث بلهجة محترمة داخل الدور ويمنع السب والألفاظ النابية.",
+   "3) أوقات الصلاة محترمة: لا فعاليات أثناء الأذان إلا لضرورة.",
+   "4) ممنوع محتوى الرقص الفاضح أو المحرمات داخل المدينة.",
+   "5) الحفاظ على واقعية الشخصية، ولا تستخدم اسماً حقيقياً لشخصية عامة.",
+   "6) الشكاوى عبر قناة التذكرة بأدب وأدلة كافية."
+  ],
+  "welcome": "حياك الله في ديرتنا. سجّل هويتك السعودية من قناة التسجيل، واجلس معنا في المجلس، وتعرف على أحياء المدينة. نتشرف بك واحداً من أهل الديرة.",
+  "goodbye": "فارقتنا يا غالي، وأهلاً بك دائماً. ديرتنا مفتوحة لك متى ما رجعت.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام بلاغات",
+   "نظام رتب تلقائية"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "كلمات محظورة للألفاظ النابية",
+   "حظر الروابط عدا قناة التصوير"
+  ],
+  "instructions": "أضف روبوت تنبيه الصلاة لقناة أوقات-الصلاة، وفعّل رتبة وافد جديد تلقائياً، وراجع تسجيل-الهوية أسبوعياً."
+ },
+ {
+  "id": 44,
+  "name": "سيرفر فايف إم عسكري",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🎖️",
+  "colors": [
+   "#3b0764",
+   "#05050a"
+  ],
+  "description": "مدينة فايف إم عسكرية: قواعد وثكنات وفرق خاصة وعمليات ميدانية بنظام رتب صارم.",
+  "roles": [
+   {
+    "name": "🎖️ اللواء قائد القاعدة",
+    "color": "#f1c40f",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "📍 عقيد العمليات",
+    "color": "#c0392b",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🪖 مقدم الانضباط",
+    "color": "#1976d2",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🎯 نقيب الفرقة",
+    "color": "#2e7d32",
+    "hoist": false,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MuteMembers",
+     "MoveMembers",
+     "ManageThreads",
+     "ManageEvents"
+    ]
+   },
+   {
+    "name": "🧗 رقيب ميداني",
+    "color": "#7b1fa2",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🪪 جندي مستجد",
+    "color": "#455a64",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "👤 مدني زائر",
+    "color": "#9e9e9e",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 بوابة القاعدة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🚪・بوابة-القاعدة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "استقبال الأفراد",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・نظام-القاعدة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "الأنظمة العسكرية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・أوامر-القاعدة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "الأوامر والتعميمات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     }
+    ]
+   },
+   {
+    "name": "🎯 العمليات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🗺️・خرائط-العمليات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "الخرائط والأهداف",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📋・إحاطة-المهمة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "توجيهات ما قبل المهمة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📝・تقارير-ما-بعد-المهمة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تقرير كل مشاركة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "⛺・سجل-الثكنات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "توزيع الأفراد على الثكنات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🪖 الفرق الخاصة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎯・فرقة-القنص",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خاص بالقنّاصة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🛰️・فرقة-الاستطلاع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مراقبة وجمع معلومات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚁・الدعم-الجوي",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تنسيق المروحيات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🛡️・فرقة-الحماية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مرافقة الشخصيات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎓 التدريب",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎓・الميدان-التدريبي",
+      "type": "text",
+      "readOnly": false,
+      "topic": "جدول المعسكرات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📚・كتيب-التكتيك",
+      "type": "text",
+      "readOnly": true,
+      "topic": "دروس وحركة فرق",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🏅・الترقيات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "ترشيحات وترقيات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "💬 الراحة",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・ساحة-الاستراحة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "أحاديث عامة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・مقترحات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・طلب-مقابلة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "طلبات القيادة",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 الاتصالات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📡 القيادة المركزية",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 فرقة الاستطلاع",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 فرقة الإنزال",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة الاستراحة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 القيادة العليا",
+    "visibleTo": [
+     "🎖️ اللواء قائد القاعدة",
+     "📍 عقيد العمليات",
+     "🪖 مقدم الانضباط"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-الانضباط",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مخالفات وإجراءات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・ديوان-القيادة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاش خاص",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع القيادة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) الانضباط والتحية والرتب مطلوبة داخل الدور العسكري.",
+   "2) لا تعمل خارج نطاق مهمتك المعتمدة ولا تتجاوز التسلسل القيادي.",
+   "3) الاستخدام العشوائي للسلاح خارج مناطق التدريب ممنوع.",
+   "4) المعلومات العسكرية داخل الدور سرية ولا تُنشر خارج القنوات المخصصة.",
+   "5) الحضور إلزامي لأربع عمليات شهرياً أو إجازة مسبقة.",
+   "6) الإساءة الحقيقية للأفراد تؤدي للتسريح."
+  ],
+  "welcome": "أهلاً بك أيها الجندي. سجّل بياناتك عند البوابة، واقرأ نظام القاعدة، وراجع جدول التدريب. الشرف والانضباط عنواننا.",
+  "goodbye": "سُرّحت من الخدمة بشرف، ونشكر خدمتك للقاعدة. سنراك عند عودتك.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام تقديمات",
+   "نظام فعاليات"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "حظر الدعوات",
+   "طلب مراجعة قبل الدخول للثكنات"
+  ],
+  "instructions": "أنشئ نموذج الالتحاق بالقاعدة، ورتّب الرتب العسكرية حسب التسلسل، وفعّل الأحداث لجدول العمليات، وقيّد الفرق الخاصة برتب مناسبة."
+ },
+ {
+  "id": 45,
+  "name": "سيرفر فايف إم شرطة",
+  "category": "فايف إم ورول بلاي",
+  "icon": "🚔",
+  "colors": [
+   "#1e3a8a",
+   "#05060f"
+  ],
+  "description": "إدارة شرطة فايف إم: بلاغات ودوريات ومحاضر وإجراءات بأكواد واضحة مع مراحل ترقية وتدريب.",
+  "roles": [
+   {
+    "name": "🚔 قائد الشرطة",
+    "color": "#1565c0",
+    "hoist": true,
+    "permissions": [
+     "ManageGuild",
+     "ManageChannels",
+     "ManageRoles",
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MentionEveryone",
+     "ManageEvents",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "🕴️ مدير الأمن العام",
+    "color": "#c62828",
+    "hoist": true,
+    "permissions": [
+     "KickMembers",
+     "BanMembers",
+     "ModerateMembers",
+     "ManageMessages",
+     "ViewAuditLog",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageThreads"
+    ]
+   },
+   {
+    "name": "📜 رئيس المحاضر",
+    "color": "#6a1b9a",
+    "hoist": true,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MoveMembers",
+     "MuteMembers",
+     "ManageNicknames"
+    ]
+   },
+   {
+    "name": "🚓 ضابط دورية",
+    "color": "#0277bd",
+    "hoist": false,
+    "permissions": [
+     "ModerateMembers",
+     "ManageMessages",
+     "MuteMembers",
+     "MoveMembers",
+     "ManageThreads",
+     "ManageEvents"
+    ]
+   },
+   {
+    "name": "🔫 وحدة التدخل السريع",
+    "color": "#212121",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "UseExternalEmojis",
+     "CreatePublicThreads",
+     "AddReactions"
+    ]
+   },
+   {
+    "name": "🧑‍✈️ شرطي مبتدئ",
+    "color": "#00838f",
+    "hoist": false,
+    "permissions": [
+     "EmbedLinks",
+     "AttachFiles",
+     "AddReactions",
+     "CreatePublicThreads",
+     "UseExternalEmojis"
+    ]
+   },
+   {
+    "name": "🪪 متدرب",
+    "color": "#78909c",
+    "hoist": false,
+    "permissions": []
+   }
+  ],
+  "categories": [
+   {
+    "name": "📌 المقر",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🚪・مقر-الشرطة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "استقبال المنتسبين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "welcome"
+     },
+     {
+      "name": "📜・لائحة-الشرطة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "إجراءات القبض والتفتيش",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "rules"
+     },
+     {
+      "name": "📢・تعاميم-القيادة",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أوامر وتعاميم",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "announcements"
+     }
+    ]
+   },
+   {
+    "name": "🚓 العمليات اليومية",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📻・أكواد-الراديو",
+      "type": "text",
+      "readOnly": true,
+      "topic": "أكواد 10 والإشارات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚨・بلاغات-الطوارئ",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تلقي البلاغات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚓・سجل-الدوريات",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تسجيل بدء وانتهاء الدورية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🧾・محاضر-القبض",
+      "type": "text",
+      "readOnly": false,
+      "topic": "رفع محضر كل قبض",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔍・قضايا-قيد-التحقيق",
+      "type": "text",
+      "readOnly": false,
+      "topic": "متابعة التحقيقات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔫 الوحدات",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🔫・غرفة-التدخل-السريع",
+      "type": "text",
+      "readOnly": false,
+      "topic": "خاص بوحدة التدخل",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚁・الدعم-الجوي",
+      "type": "text",
+      "readOnly": false,
+      "topic": "الطيران والرصد",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🐕・الكلاب-البوليسية",
+      "type": "text",
+      "readOnly": false,
+      "topic": "وحدة K9",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🎓 التطوير",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "🎓・أكاديمية-الشرطة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "مواد وتدريب",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "📈・الترقيات-والنقاط",
+      "type": "text",
+      "readOnly": false,
+      "topic": "نقاط الأداء",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🗒️・تقييم-الأداء",
+      "type": "text",
+      "readOnly": false,
+      "topic": "تقييمات المشرفين",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "💬 داخل المركز",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "💬・استراحة-الضباط",
+      "type": "text",
+      "readOnly": false,
+      "topic": "حديث عام",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "general"
+     },
+     {
+      "name": "💡・اقتراحات-التطوير",
+      "type": "text",
+      "readOnly": false,
+      "topic": "اقتراحات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "suggestions"
+     },
+     {
+      "name": "🎫・شكاوى-ضد-الأفراد",
+      "type": "text",
+      "readOnly": false,
+      "topic": "شكاوى وتذاكر",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "tickets"
+     }
+    ]
+   },
+   {
+    "name": "🔊 الراديو",
+    "visibleTo": null,
+    "channels": [
+     {
+      "name": "📻 الراديو الرئيسي",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚓 دورية الشمال",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🚓 دورية الجنوب",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 غرفة التحقيق",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   },
+   {
+    "name": "🔒 الإدارة العليا",
+    "visibleTo": [
+     "🚔 قائد الشرطة",
+     "🕴️ مدير الأمن العام",
+     "📜 رئيس المحاضر"
+    ],
+    "channels": [
+     {
+      "name": "📋・سجل-القيادة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "عقوبات وإجراءات",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": "logs"
+     },
+     {
+      "name": "🔒・اجتماع-القادة",
+      "type": "text",
+      "readOnly": false,
+      "topic": "قرارات سرية",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     },
+     {
+      "name": "🔊 اجتماع القيادة",
+      "type": "voice",
+      "readOnly": false,
+      "topic": "",
+      "visibleTo": null,
+      "slowmode": 0,
+      "purpose": null
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "1) يُستخدم الراديو للأكواد الرسمية فقط، ويُمنع الحديث الجانبي أثناء البلاغات.",
+   "2) لا يتم القبض إلا بسبب مبرر وبالإجراء الصحيح وقراءة الحقوق.",
+   "3) محضر القبض يُرفع خلال عشر دقائق من انتهاء الحالة.",
+   "4) استخدام القوة يتدرج حسب الموقف ولا يُسمح بالمبالغة.",
+   "5) ممنوع إساءة استخدام المركبات والمعدات الشرطية.",
+   "6) الفساد أو التسريب أو التعاون مع عصابة يعني الفصل الفوري."
+  ],
+  "welcome": "أهلاً بك في الشرطة. اقرأ اللائحة وأكواد الراديو، وسجّل نفسك في أكاديمية الشرطة، وابدأ دورية تدريبية مع ضابط مرشد. خدمة وطن.",
+  "goodbye": "انتهت خدمتك بالشرطة. شكراً على جهدك، وتُرحّب بك الإدارة إن عدت لخدمة المدينة.",
+  "systems": [
+   "نظام اقتراحات",
+   "نظام تذاكر",
+   "سجلات الإدارة",
+   "نظام بلاغات",
+   "نظام تقديمات"
+  ],
+  "protection": [
+   "مستوى التحقق: عالٍ",
+   "فلتر المحتوى: فحص كل الرسائل",
+   "منع الروابط خارج قنوات الأدلة",
+   "منح رتب الضباط يدوياً فقط"
+  ],
+  "instructions": "ثبّت أكواد الراديو في قناتها، وربط نموذج رفع المحاضر في محاضر-القبض، وفعّل نظام نقاط لتقدم الرتب، واربط بلاغات-الطوارئ بنظام البلاغات."
+ }
+]

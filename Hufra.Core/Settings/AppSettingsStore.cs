@@ -36,6 +36,7 @@ namespace Hufra.Core.Settings
             public string Ck3ModPath { get; set; }
             public string DiscordBotTokenProtected { get; set; }
             public string DiscordGuildId { get; set; }
+            public string SeenNotice { get; set; }
             public string MinecraftModsPath { get; set; }
             public string Ck3GamePath { get; set; }
             public string ProfileName { get; set; }
@@ -80,6 +81,15 @@ namespace Hufra.Core.Settings
         {
             var data = Load();
             data.DiscordBotTokenProtected = string.IsNullOrWhiteSpace(token) ? null : SecretStore.Protect(token.Trim());
+            Save(data);
+        }
+
+        public static string GetSeenNotice() => Load().SeenNotice;
+
+        public static void SetSeenNotice(string id)
+        {
+            var data = Load();
+            data.SeenNotice = id;
             Save(data);
         }
 
