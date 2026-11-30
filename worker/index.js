@@ -46,20 +46,8 @@ export function checkRoute(method, path, owned, botId) {
   }
   if ((m = path.match(/^guilds\/(\d+)\/roles\/(\d+)$/)) && method === "DELETE") return { ok: own(m[1]) };
   if ((m = path.match(/^guilds\/(\d+)\/members\/(\d+)$/)) && method === "GET") return { ok: own(m[1]) && m[2] === botId };
-  if ((m = path.match(/^channels\/(\d+)$/)) && (method === "DELETE" || method === "PATCH" || method === "GET")) return { ok: true, channel: m[1] };
+  if ((m = path.match(/^channels\/(\d+)$/)) && method === "DELETE") return { ok: true, channel: m[1] };
   if ((m = path.match(/^channels\/(\d+)\/permissions\/(\d+)$/)) && method === "PUT") return { ok: true, channel: m[1] };
-  // رسائل (إعلانات Embed) وحذف جماعي للرسائل
-  if ((m = path.match(/^channels\/(\d+)\/messages$/)) && method === "POST") return { ok: true, channel: m[1] };
-  if ((m = path.match(/^channels\/(\d+)\/messages\/bulk-delete$/)) && method === "POST") return { ok: true, channel: m[1] };
-  // رتبة واحدة: تعديل الاسم/اللون/الصلاحيات (مع منع Administrator)
-  if ((m = path.match(/^guilds\/(\d+)\/roles\/(\d+)$/)) && method === "PATCH") return { ok: own(m[1]), adminCheck: true };
-  // الأعضاء والإشراف
-  if ((m = path.match(/^guilds\/(\d+)\/members$/)) && method === "GET") return { ok: own(m[1]) };
-  if ((m = path.match(/^guilds\/(\d+)\/members\/search$/)) && method === "GET") return { ok: own(m[1]) };
-  if ((m = path.match(/^guilds\/(\d+)\/members\/(\d+)$/)) && (method === "DELETE" || method === "PATCH")) return { ok: own(m[1]), memberPatch: method === "PATCH" };
-  if ((m = path.match(/^guilds\/(\d+)\/members\/(\d+)\/roles\/(\d+)$/)) && (method === "PUT" || method === "DELETE")) return { ok: own(m[1]) };
-  if ((m = path.match(/^guilds\/(\d+)\/bans$/)) && method === "GET") return { ok: own(m[1]) };
-  if ((m = path.match(/^guilds\/(\d+)\/bans\/(\d+)$/)) && (method === "PUT" || method === "DELETE")) return { ok: own(m[1]) };
   return { ok: false };
 }
 
@@ -161,13 +149,6 @@ async function handle(req, env, url, path) {
       let body;
       if (req.method !== "GET" && req.method !== "DELETE") {
         body = await req.text();
-        if (rule.memberPatch) {
-          // من الإشراف نسمح فقط بالكتم/فك الكتم وتغيير اللقب
-          try {
-            const b = JSON.parse(body || "{}");
-            if (Object.keys(b).some((k) => !["communication_disabled_until", "nick"].includes(k))) return json({ message: "تعديل غير مسموح للعضو." }, 403);
-          } catch { return json({ message: "طلب غير صالح." }, 400); }
-        }
         if (rule.adminCheck) {
           try {
             const b = JSON.parse(body || "{}");

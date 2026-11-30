@@ -228,7 +228,7 @@ namespace Hufra.App
             {
                 "Home" => new HomeView(),
                 "Support" => new SupportView(),
-                "Discord" => new DiscordHubView(),
+                "Discord" => new DiscordBotView(),
                 "Updates" => new UpdatesView(),
                 "Settings" => new SettingsView(),
                 _ => MainContent.Content,
