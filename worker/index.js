@@ -46,8 +46,20 @@ export function checkRoute(method, path, owned, botId) {
   }
   if ((m = path.match(/^guilds\/(\d+)\/roles\/(\d+)$/)) && method === "DELETE") return { ok: own(m[1]) };
   if ((m = path.match(/^guilds\/(\d+)\/members\/(\d+)$/)) && method === "GET") return { ok: own(m[1]) && m[2] === botId };
-  if ((m = path.match(/^channels\/(\d+)$/)) && method === "DELETE") return { ok: true, channel: m[1] };
+  if ((m = path.match(/^channels\/(\d+)$/)) && (method === "DELETE" || method === "PATCH" || method === "GET")) return { ok: true, channel: m[1] };
   if ((m = path.match(/^channels\/(\d+)\/permissions\/(\d+)$/)) && method === "PUT") return { ok: true, channel: m[1] };
+  // رسائل (إعلانات Embed) وحذف جماعي للرسائل
+  if ((m = path.match(/^channels\/(\d+)\/messages$/)) && method === "POST") return { ok: true, channel: m[1] };
+  if ((m = path.match(/^channels\/(\d+)\/messages\/bulk-delete$/)) && method === "POST") return { ok: true, channel: m[1] };
+  // رتبة واحدة: تعديل الاسم/اللون/الصلاحيات (مع منع Administrator)
+  if ((m = path.match(/^guilds\/(\d+)\/roles\/(\d+)$/)) && method === "PATCH") return { ok: own(m[1]), adminCheck: true };
+  // الأعضاء والإشراف
+  if ((m = path.match(/^guilds\/(\d+)\/members$/)) && method === "GET") return { ok: own(m[1]) };
+  if ((m = path.match(/^guilds\/(\d+)\/members\/search$/)) && method === "GET") return { ok: own(m[1]) };
+  if ((m = path.match(/^guilds\/(\d+)\/members\/(\d+)$/)) && (method === "DELETE" || method === "PATCH")) return { ok: own(m[1]), memberPatch: method === "PATCH" };
+  if ((m = path.match(/^guilds\/(\d+)\/members\/(\d+)\/roles\/(\d+)$/)) && (method === "PUT" || method === "DELETE")) return { ok: own(m[1]) };
+  if ((m = path.match(/^guilds\/(\d+)\/bans$/)) && method === "GET") return { ok: own(m[1]) };
+  if ((m = path.match(/^guilds\/(\d+)\/bans\/(\d+)$/)) && (method === "PUT" || method === "DELETE")) return { ok: own(m[1]) };
   return { ok: false };
 }
 
@@ -103,14 +115,30 @@ async function handle(req, env, url, path) {
       if (!me.ok || !gs.ok) return json({ error: "discord_failed" }, 502);
       const user = await me.json();
       const owned = (await gs.json()).filter((g) => g.owner).map((g) => [g.id, g.name]);
+      if (env.HUFRA_KV) {
+        const rec = (await env.HUFRA_KV.get("u:" + user.id, "json")) || { id: user.id, first: Date.now(), logins: 0 };
+        if (rec.banned) return json({ error: "banned", message: "هذا الحساب محظور من استخدام حُفرة." }, 403);
+        rec.name = user.global_name || user.username; rec.last = Date.now(); rec.logins++; rec.guilds = owned.length;
+        await env.HUFRA_KV.put("u:" + user.id, JSON.stringify(rec));
+      }
       const session = await signSession({ uid: user.id, owned, exp: Math.floor(Date.now() / 1000) + SESSION_HOURS * 3600 }, env.SESSION_SECRET);
       return json({ session, user: { id: user.id, name: user.global_name || user.username }, clientId: env.CLIENT_ID, guilds: await listOwned({ owned }, env) });
+    }
+
+    // ---------- الأدمن (يتحقق منه الخادم فقط) ----------
+    if (path === "admin/login" && req.method === "POST") return adminLogin(req, env);
+    if (path.startsWith("admin/")) return adminRoute(req, env, path);
+
+    // إشعار عام من الأدمن (بدون جلسة، للقراءة فقط)
+    if (path === "notice" && req.method === "GET") {
+      const n = env.HUFRA_KV ? await env.HUFRA_KV.get("notice", "json") : null;
+      return json({ notice: n });
     }
 
     // باقي المسارات تحتاج جلسة صالحة
     const auth = req.headers.get("authorization") || "";
     const session = await verifySession(auth.replace(/^Session\s+/i, ""), env.SESSION_SECRET);
-    if (!session) return json({ error: "session_expired" }, 401);
+    if (!session || !Array.isArray(session.owned)) return json({ error: "session_expired" }, 401);
     const owned = session.owned.map((x) => x[0]);
 
     // 2) تحديث حالة السيرفرات (هل البوت داخلها؟)
@@ -133,6 +161,13 @@ async function handle(req, env, url, path) {
       let body;
       if (req.method !== "GET" && req.method !== "DELETE") {
         body = await req.text();
+        if (rule.memberPatch) {
+          // من الإشراف نسمح فقط بالكتم/فك الكتم وتغيير اللقب
+          try {
+            const b = JSON.parse(body || "{}");
+            if (Object.keys(b).some((k) => !["communication_disabled_until", "nick"].includes(k))) return json({ message: "تعديل غير مسموح للعضو." }, 403);
+          } catch { return json({ message: "طلب غير صالح." }, 400); }
+        }
         if (rule.adminCheck) {
           try {
             const b = JSON.parse(body || "{}");
@@ -151,4 +186,79 @@ async function handle(req, env, url, path) {
     return json({ error: "not_found" }, 404);
     }
   }
+}
+
+// ---------- لوحة الأدمن ----------
+const ADMIN_HOURS = 2;
+
+async function safeEqual(a, b, env) {
+  const k = await hmacKey(env.SESSION_SECRET, "sign");
+  const [x, y] = await Promise.all([crypto.subtle.sign("HMAC", k, enc.encode(String(a))), crypto.subtle.sign("HMAC", k, enc.encode(String(b)))]);
+  const ax = new Uint8Array(x), by = new Uint8Array(y);
+  let d = 0; for (let i = 0; i < ax.length; i++) d |= ax[i] ^ by[i];
+  return d === 0;
+}
+
+async function adminLogin(req, env) {
+  if (!env.ADMIN_CODE) return json({ error: "admin_not_configured", message: "رمز الأدمن غير مضبوط في الخادم (ADMIN_CODE)." }, 503);
+  const ip = req.headers.get("cf-connecting-ip") || "x";
+  if (env.HUFRA_KV) {
+    const tries = Number((await env.HUFRA_KV.get("adm:" + ip)) || 0);
+    if (tries >= 5) return json({ error: "locked", message: "محاولات كثيرة. حاول بعد 15 دقيقة." }, 429);
+  }
+  const { code } = await req.json().catch(() => ({}));
+  if (!code || !(await safeEqual(code, env.ADMIN_CODE, env))) {
+    if (env.HUFRA_KV) {
+      const tries = Number((await env.HUFRA_KV.get("adm:" + ip)) || 0) + 1;
+      await env.HUFRA_KV.put("adm:" + ip, String(tries), { expirationTtl: 900 });
+    }
+    return json({ error: "bad_code", message: "رمز الأدمن غير صحيح." }, 401);
+  }
+  const token = await signSession({ admin: true, exp: Math.floor(Date.now() / 1000) + ADMIN_HOURS * 3600 }, env.SESSION_SECRET);
+  return json({ token, kv: !!env.HUFRA_KV });
+}
+
+async function adminRoute(req, env, path) {
+  const auth = req.headers.get("authorization") || "";
+  const p = await verifySession(auth.replace(/^Session\s+/i, ""), env.SESSION_SECRET);
+  if (!p || p.admin !== true) return json({ error: "forbidden" }, 403);
+  const kv = env.HUFRA_KV;
+  const listUsers = async () => {
+    if (!kv) return [];
+    const out = []; let cursor;
+    do {
+      const l = await kv.list({ prefix: "u:", cursor });
+      for (const k of l.keys) { const v = await kv.get(k.name, "json"); if (v) out.push(v); }
+      cursor = l.list_complete ? undefined : l.cursor;
+    } while (cursor);
+    return out;
+  };
+
+  if (path === "admin/stats" && req.method === "GET") {
+    const guilds = await botGuildIds(env);
+    const users = await listUsers();
+    return json({
+      kv: !!kv, botGuilds: guilds.length, botOnline: guilds.length >= 0,
+      clients: kv ? users.length : null, banned: kv ? users.filter((u) => u.banned).length : null,
+      subscriptions: null, // يُفعَّل مع نظام الاشتراكات
+    });
+  }
+  if (path === "admin/clients" && req.method === "GET") return json({ kv: !!kv, clients: await listUsers() });
+  let m;
+  if ((m = path.match(/^admin\/clients\/(\d+)\/(ban|unban)$/)) && req.method === "POST") {
+    if (!kv) return json({ error: "no_kv", message: "قاعدة البيانات غير مربوطة (HUFRA_KV)." }, 503);
+    const rec = await kv.get("u:" + m[1], "json");
+    if (!rec) return json({ error: "not_found" }, 404);
+    rec.banned = m[2] === "ban";
+    await kv.put("u:" + m[1], JSON.stringify(rec));
+    return json({ ok: true, client: rec });
+  }
+  if (path === "admin/notice" && req.method === "POST") {
+    if (!kv) return json({ error: "no_kv", message: "قاعدة البيانات غير مربوطة (HUFRA_KV)." }, 503);
+    const { title, text } = await req.json().catch(() => ({}));
+    if (!text) { await kv.delete("notice"); return json({ ok: true, cleared: true }); }
+    await kv.put("notice", JSON.stringify({ id: Date.now(), title: String(title || "إشعار من حُفرة").slice(0, 80), text: String(text).slice(0, 500) }));
+    return json({ ok: true });
+  }
+  return json({ error: "not_found" }, 404);
 }

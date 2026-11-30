@@ -8,3 +8,7 @@ CLIENT_ID = "1574866992257826967"
 #   npx wrangler secret put BOT_TOKEN
 #   npx wrangler secret put CLIENT_SECRET
 #   npx wrangler secret put SESSION_SECRET
+
+# اختياري لقائمة العملاء/الحظر/الإشعارات في لوحة الأدمن:
+# أنشئ KV Namespace من Cloudflare ثم اربطه باسم HUFRA_KV (Settings → Bindings → KV namespace).
+# رمز الأدمن: أضف Secret باسم ADMIN_CODE (لا تكتبه هنا).
