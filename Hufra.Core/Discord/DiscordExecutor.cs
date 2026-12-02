@@ -61,8 +61,11 @@ namespace Hufra.Core.Discord
         {
             var result = new ExecutionResult();
 
-            foreach (var r in await _api.GetRolesAsync(_guildId, ct)) _roleIds[r.Name] = r.Id;
-            foreach (var c in await _api.GetChannelsAsync(_guildId, ct)) _channels[Normalize(c.Name)] = c;
+            var rolesTask = _api.GetRolesAsync(_guildId, ct);
+            var chTask = _api.GetChannelsAsync(_guildId, ct);
+            await Task.WhenAll(rolesTask, chTask);
+            foreach (var r in rolesTask.Result) _roleIds[r.Name] = r.Id;
+            foreach (var c in chTask.Result) _channels[Normalize(c.Name)] = c;
 
             foreach (var a in plan.Actions)
             {
@@ -80,7 +83,7 @@ namespace Hufra.Core.Discord
                     log("❌ " + a.Describe() + "\n    السبب: " + ex.Message);
                     if (ex is DiscordApiException { Status: 401 }) break; // لا فائدة من المتابعة
                 }
-                await Task.Delay(300, ct); // تجنّب حدود المعدّل
+                await Task.Delay(120, ct); // DiscordApi يعيد المحاولة تلقائياً عند 429
             }
             return result;
         }

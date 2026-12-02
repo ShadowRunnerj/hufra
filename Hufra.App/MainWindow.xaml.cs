@@ -22,6 +22,17 @@ namespace Hufra.App
             VersionText.Text = $"النسخة: {CurrentVersion}   |   اللغة: العربية";
             ProviderStatusText.Text = "تطوير: BASSAM DEV";
             Loaded += async (_, __) => { await CheckForUpdateAsync(); await ShowNoticeAsync(); };
+            PreviewKeyDown += (_, ev) =>
+            {
+                if (!System.Windows.Input.Keyboard.Modifiers.HasFlag(System.Windows.Input.ModifierKeys.Control)) return;
+                RadioButton target = ev.Key switch
+                {
+                    System.Windows.Input.Key.D1 => NavHome, System.Windows.Input.Key.D2 => NavDiscord,
+                    System.Windows.Input.Key.D3 => NavUpdates, System.Windows.Input.Key.D4 => NavSettings,
+                    System.Windows.Input.Key.D5 => NavSupport, _ => null,
+                };
+                if (target != null) { target.IsChecked = true; ev.Handled = true; }
+            };
         }
 
         private Hufra.Core.Admin.AdminApi _admin;

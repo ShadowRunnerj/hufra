@@ -223,6 +223,24 @@ namespace Hufra.App.Views
             SendButton.Content = busy ? "⏳..." : "إرسال ➤";
         }
 
+        private void FillPlanChecks(DiscordPlan plan)
+        {
+            PlanChecks.Children.Clear();
+            int i = 1;
+            foreach (var a in plan.Actions)
+            {
+                PlanChecks.Children.Add(new CheckBox
+                {
+                    IsChecked = true, Margin = new Thickness(0, 2, 0, 2), FontSize = 12.5,
+                    Content = new TextBlock { Text = $"{i++}. {a.Describe()}", TextWrapping = TextWrapping.Wrap },
+                    Foreground = a.IsDestructive ? Brushes.Firebrick : (Brush)FindResource("BrownDarkestBrush"),
+                });
+            }
+        }
+
+        private void CheckAll_Click(object sender, RoutedEventArgs e) { foreach (var c in PlanChecks.Children.OfType<CheckBox>()) c.IsChecked = true; }
+        private void UncheckAll_Click(object sender, RoutedEventArgs e) { foreach (var c in PlanChecks.Children.OfType<CheckBox>()) c.IsChecked = false; }
+
         private async void Send_Click(object sender, RoutedEventArgs e)
         {
             string text = InputBox.Text.Trim();
@@ -238,8 +256,11 @@ namespace Hufra.App.Views
             _cts = new CancellationTokenSource();
             try
             {
-                var roles = await _api.GetRolesAsync(_guildId, _cts.Token);
-                var channels = await _api.GetChannelsAsync(_guildId, _cts.Token);
+                var rolesTask = _api.GetRolesAsync(_guildId, _cts.Token);
+                var channelsTask = _api.GetChannelsAsync(_guildId, _cts.Token);
+                await Task.WhenAll(rolesTask, channelsTask);
+                var roles = rolesTask.Result;
+                var channels = channelsTask.Result;
                 DiscordPlan plan;
                 if (string.IsNullOrWhiteSpace(AppSettingsStore.GetGeminiApiKey()))
                     plan = LocalPlanner.Plan(text, roles.Select(r => r.Name), channels.Select(c => c.Name));
@@ -275,6 +296,7 @@ namespace Hufra.App.Views
                     AddBubble(false, msg);
                     History.Add(("model", reply + " [خطة: " + plan.Actions.Count + " إجراء، لم تُنفَّذ بعد]"));
                     _pending = plan;
+                    FillPlanChecks(plan);
                     PlanPanel.Visibility = Visibility.Visible;
                 }
             }
@@ -294,7 +316,10 @@ namespace Hufra.App.Views
         private async void Execute_Click(object sender, RoutedEventArgs e)
         {
             if (_pending == null || !Connected || _busy) return;
-            var plan = _pending;
+            var plan = new DiscordPlan { Message = _pending.Message };
+            for (int i = 0; i < _pending.Actions.Count && i < PlanChecks.Children.Count; i++)
+                if (PlanChecks.Children[i] is CheckBox cb && cb.IsChecked == true) plan.Actions.Add(_pending.Actions[i]);
+            if (plan.Actions.Count == 0) { AddBubble(false, "ما حددت أي عنصر للتنفيذ."); return; }
 
             if (plan.HasDestructive)
             {
